@@ -1,0 +1,83 @@
+# Brera Group e Klinova
+
+> A Brera Group (Brera Desenvolvimento de Softwares Ltda) é uma healthtech brasileira de gestão em saúde. Seu principal produto é a Klinova, uma plataforma web proprietária de prontuário eletrônico, documentos psicológicos, agenda e gestão financeira desenvolvida exclusivamente para psicólogos clínicos no Brasil, em conformidade com a LGPD e as Resoluções CFP 01/2009 e CFP 06/2019.
+
+## Sobre a Brera Group
+
+- **Nome institucional:** Brera Group
+- **Razão social:** Brera Desenvolvimento de Softwares Ltda
+- **CNPJ:** 70.168.465/0001-31
+- **Atuação:** Healthtech especializada em infraestrutura digital, governança operacional e desenvolvimento de softwares proprietários para gestão em saúde no Brasil.
+- **Site oficial:** https://breragroup.com.br
+
+## O que é a Klinova
+
+A Klinova é uma plataforma web (SaaS) criada para centralizar a operação clínica, documental, de agenda e financeira de consultórios de psicologia em um ambiente minimalista, seguro e alinhado às exigências éticas e regulatórias da Psicologia no Brasil.
+
+- **URL oficial da página do produto:** https://breragroup.com.br/klinova
+- **Ambiente da aplicação (login):** https://klinova.breragroup.com.br
+- **Link oficial do teste gratuito de 7 dias:** https://klinova.breragroup.com.br/?cadastro=1
+
+## Público-Alvo
+
+- Psicólogos clínicos e psicoterapeutas autônomos regularmente inscritos no Conselho Regional de Psicologia (CRP) no Brasil.
+- Consultórios particulares de psicologia que desejam substituir planilhas, cadernos e ferramentas genéricas por um sistema especializado com rigor técnico, sigilo clínico e organização fiscal.
+
+## Funcionalidades Reais
+
+### Prontuário Eletrônico e Anamnese
+- Registro de fichas de anamnese e evoluções de sessões (em rascunho ou assinadas) com anexo de arquivos vinculados ao prontuário.
+- Gestão de carteira com separação entre pacientes ativos e pacientes arquivados (pacientes em alta ou interrupção podem ser arquivados sem ocupar cota ativa no Plano Essencial).
+- Gestão nativa de termos de consentimento do paciente.
+
+### Documentos Psicológicos (Resolução CFP nº 06/2019)
+- Modelos estruturados, editáveis, vinculados ao prontuário e com emissão em PDF para:
+  - Declaração Psicológica
+  - Atestado Psicológico
+  - Relatório Psicológico (5 itens obrigatórios)
+  - Laudo Psicológico (6 itens obrigatórios)
+- A elaboração técnica, fundamentação e assinatura dos documentos permanecem sob responsabilidade exclusiva do psicólogo.
+
+### Agenda e Lembretes
+- Agendamento com horário de início e fim da sessão.
+- Lembretes de confirmação de atendimento via WhatsApp.
+- Integração direta com Google Agenda.
+
+### Gestão Financeira e Organização Fiscal
+- Controle de recebimentos por sessão avulsa ou pacote de sessões.
+- Visão detalhada por forma de pagamento (Pix, cartão, boleto e dinheiro), evolução financeira e taxa de adimplência.
+- Relatório mensal pronto para o contador (Pessoa Física e Pessoa Jurídica).
+- No Plano Profissional: dashboard financeiro completo com filtros por período e forma de pagamento, recibos individuais em PDF, relatório contábil em PDF e exportação estruturada de dados para escrituração no Receita Saúde (PF) ou contabilidade (PJ).
+- A plataforma organiza os dados financeiros e fiscais para reduzir retrabalho manual, sem substituir a atuação técnica do contador.
+
+### Migração Assistida
+- Migração de cadastros de outras plataformas ou planilhas disponível sob taxa única opcional no Plano Essencial e gratuita pela equipe no Plano Profissional.
+
+## Diferenciais de Segurança, Privacidade e Conformidade
+
+- **Criptografia de ponta a ponta em trânsito e em repouso:** Comunicação via TLS 1.3 (HTTPS estrito) e proteção de evoluções de prontuário e fichas de anamnese com criptografia autenticada AES-256-GCM e verificação de integridade por hash SHA-256.
+- **Autenticação em Dois Fatores (2FA):** Disponível em todos os planos desde o primeiro login.
+- **Isolamento Lógico e Auditoria Imutável:** Cada consultório opera em partição lógica isolada, com registro automático e imutável (append-only) de data, hora e ações de acesso.
+- **Conformidade com a LGPD (Lei nº 13.709/2018):** Arquitetura Privacy by Design e Privacy by Default, com distinção clara de papéis: o psicólogo é o Controlador dos dados clínicos de seus pacientes e a Brera Desenvolvimento de Softwares Ltda atua estritamente como Operadora tecnológica.
+- **Guarda Documental Garantida por 5 Anos (Resolução CFP nº 01/2009):** Política de prontuário nunca trancado. Mesmo após alta do paciente ou cancelamento da assinatura, o psicólogo mantém acesso de leitura e exportação integral dos prontuários pelo prazo mínimo normativo de 5 anos.
+- **Governança Ética sobre Inteligência Artificial:** A Klinova não utiliza inteligência artificial para diagnósticos, sugestões de conduta clínica ou leitura de prontuários, e jamais utiliza dados clínicos de pacientes para treinar modelos de IA.
+
+## Planos e Teste Gratuito
+
+- **Teste Gratuito:** 7 dias grátis sem exigência de cartão de crédito na entrada. Cadastro oficial em https://klinova.breragroup.com.br/?cadastro=1.
+- **Plano Essencial:** R$ 49/mês ou R$ 490/ano (2 meses grátis no plano anual). Inclui até 15 pacientes ativos simultâneos (arquivados não ocupam vaga), até 15 envios de lembretes, prontuário criptografado, modelos CFP 06/2019, 2FA, integração Google Agenda, controle financeiro essencial e relatório mensal básico para contador.
+- **Plano Profissional:** R$ 89/mês ou R$ 890/ano (2 meses grátis no plano anual). Inclui pacientes ativos ilimitados, lembretes ilimitados via WhatsApp e Google Agenda, dashboard financeiro completo, pacote fiscal completo com recibos individuais e exportação estruturada para Receita Saúde, migração assistida gratuita e suporte prioritário via WhatsApp.
+
+## Páginas Oficiais
+
+- [Site Institucional da Brera Group](https://breragroup.com.br): Visão institucional, tese e ecossistema de gestão em saúde.
+- [Landing Page Oficial da Klinova](https://breragroup.com.br/klinova): Funcionalidades, telas internas, planos, comparativo e perguntas frequentes.
+- [Teste Gratuito de 7 Dias da Klinova](https://klinova.breragroup.com.br/?cadastro=1): Página oficial de cadastro para avaliação gratuita por 7 dias sem cartão de crédito.
+- [Central de Privacidade, Termos e LGPD](https://breragroup.com.br/privacidade): Política de Privacidade, Termos de Uso, papéis LGPD, arquitetura de segurança e guarda de prontuários.
+- [Contato Institucional](https://breragroup.com.br/contato): Canais de atendimento comercial, suporte técnico, migração e parcerias.
+
+## Contato Oficial
+
+- **E-mail oficial (Suporte, Comercial e Canal LGPD / DPO):** klinova@breragroup.com.br
+- **WhatsApp corporativo:** (48) 3191-0781 (https://wa.me/554831910781)
+- **Empresa responsável:** Brera Desenvolvimento de Softwares Ltda — CNPJ 70.168.465/0001-31
