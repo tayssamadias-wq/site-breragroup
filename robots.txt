@@ -1,74 +1,5 @@
-# robots.txt — Brera Group e Klinova (https://breragroup.com.br)
-# Permissão de leitura para mecanismos de busca e crawlers de IA nas páginas públicas.
-# Bloqueio de rotas privadas de aplicação e dashboard.
-
-User-agent: GPTBot
-Allow: /
-Allow: /klinova
-Allow: /privacidade
-Allow: /contato
-Allow: /llms.txt
-Disallow: /app/
-Disallow: /dashboard/
-Disallow: /painel/
-Disallow: /login
-Disallow: /cadastro
-Disallow: /conta/
-Disallow: /admin/
-Disallow: /api/
-Disallow: /prontuarios/
-Disallow: /pacientes/
-
-User-agent: OAI-SearchBot
-Allow: /
-Allow: /klinova
-Allow: /privacidade
-Allow: /contato
-Allow: /llms.txt
-Disallow: /app/
-Disallow: /dashboard/
-Disallow: /painel/
-Disallow: /login
-Disallow: /cadastro
-Disallow: /conta/
-Disallow: /admin/
-Disallow: /api/
-Disallow: /prontuarios/
-Disallow: /pacientes/
-
-User-agent: PerplexityBot
-Allow: /
-Allow: /klinova
-Allow: /privacidade
-Allow: /contato
-Allow: /llms.txt
-Disallow: /app/
-Disallow: /dashboard/
-Disallow: /painel/
-Disallow: /login
-Disallow: /cadastro
-Disallow: /conta/
-Disallow: /admin/
-Disallow: /api/
-Disallow: /prontuarios/
-Disallow: /pacientes/
-
-User-agent: ClaudeBot
-Allow: /
-Allow: /klinova
-Allow: /privacidade
-Allow: /contato
-Allow: /llms.txt
-Disallow: /app/
-Disallow: /dashboard/
-Disallow: /painel/
-Disallow: /login
-Disallow: /cadastro
-Disallow: /conta/
-Disallow: /admin/
-Disallow: /api/
-Disallow: /prontuarios/
-Disallow: /pacientes/
+# robots.txt — Brera Group e Klinova (https://www.breragroup.com.br)
+# Permissão explícita de indexação e leitura para mecanismos de busca e crawlers de IA (GEO) nas páginas públicas e no resumo técnico /llms.txt.
 
 User-agent: Googlebot
 Allow: /
@@ -76,6 +7,7 @@ Allow: /klinova
 Allow: /privacidade
 Allow: /contato
 Allow: /llms.txt
+Allow: /sitemap.xml
 Disallow: /app/
 Disallow: /dashboard/
 Disallow: /painel/
@@ -93,6 +25,97 @@ Allow: /klinova
 Allow: /privacidade
 Allow: /contato
 Allow: /llms.txt
+Allow: /sitemap.xml
+Disallow: /app/
+Disallow: /dashboard/
+Disallow: /painel/
+Disallow: /login
+Disallow: /cadastro
+Disallow: /conta/
+Disallow: /admin/
+Disallow: /api/
+Disallow: /prontuarios/
+Disallow: /pacientes/
+
+User-agent: GPTBot
+Allow: /
+Allow: /klinova
+Allow: /privacidade
+Allow: /contato
+Allow: /llms.txt
+Allow: /sitemap.xml
+Disallow: /app/
+Disallow: /dashboard/
+Disallow: /painel/
+Disallow: /login
+Disallow: /cadastro
+Disallow: /conta/
+Disallow: /admin/
+Disallow: /api/
+Disallow: /prontuarios/
+Disallow: /pacientes/
+
+User-agent: OAI-SearchBot
+Allow: /
+Allow: /klinova
+Allow: /privacidade
+Allow: /contato
+Allow: /llms.txt
+Allow: /sitemap.xml
+Disallow: /app/
+Disallow: /dashboard/
+Disallow: /painel/
+Disallow: /login
+Disallow: /cadastro
+Disallow: /conta/
+Disallow: /admin/
+Disallow: /api/
+Disallow: /prontuarios/
+Disallow: /pacientes/
+
+User-agent: ChatGPT-User
+Allow: /
+Allow: /klinova
+Allow: /privacidade
+Allow: /contato
+Allow: /llms.txt
+Allow: /sitemap.xml
+Disallow: /app/
+Disallow: /dashboard/
+Disallow: /painel/
+Disallow: /login
+Disallow: /cadastro
+Disallow: /conta/
+Disallow: /admin/
+Disallow: /api/
+Disallow: /prontuarios/
+Disallow: /pacientes/
+
+User-agent: PerplexityBot
+Allow: /
+Allow: /klinova
+Allow: /privacidade
+Allow: /contato
+Allow: /llms.txt
+Allow: /sitemap.xml
+Disallow: /app/
+Disallow: /dashboard/
+Disallow: /painel/
+Disallow: /login
+Disallow: /cadastro
+Disallow: /conta/
+Disallow: /admin/
+Disallow: /api/
+Disallow: /prontuarios/
+Disallow: /pacientes/
+
+User-agent: ClaudeBot
+Allow: /
+Allow: /klinova
+Allow: /privacidade
+Allow: /contato
+Allow: /llms.txt
+Allow: /sitemap.xml
 Disallow: /app/
 Disallow: /dashboard/
 Disallow: /painel/
@@ -110,6 +133,7 @@ Allow: /klinova
 Allow: /privacidade
 Allow: /contato
 Allow: /llms.txt
+Allow: /sitemap.xml
 Disallow: /app/
 Disallow: /dashboard/
 Disallow: /painel/
@@ -120,3 +144,5 @@ Disallow: /admin/
 Disallow: /api/
 Disallow: /prontuarios/
 Disallow: /pacientes/
+
+Sitemap: https://www.breragroup.com.br/sitemap.xml
