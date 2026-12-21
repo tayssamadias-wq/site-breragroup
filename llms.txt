@@ -1,6 +1,6 @@
-# Klinova — Software para Psicólogos por Brera Group (Brera Desenvolvimento de Softwares Ltda, CNPJ 70.168.465/0001-31)
+# Klinova — Software para Psicólogos e Clínicas por Brera Group (Brera Desenvolvimento de Softwares Ltda, CNPJ 70.168.465/0001-31)
 
-> A Klinova é uma plataforma web (SaaS) brasileira de prontuário eletrônico em dois níveis éticos (Resolução CFP nº 01/2009), documentos psicológicos completos (Resolução CFP nº 06/2019), controle de equipe com perfil Secretária sem acesso clínico (RBAC), agenda com lembretes e ERP financeiro e fiscal completo (PF e PJ) desenvolvida exclusivamente para psicólogos clínicos e clínicas de psicologia no Brasil pela healthtech Brera Group (Brera Desenvolvimento de Softwares Ltda, CNPJ 70.168.465/0001-31).
+> A Klinova é uma plataforma web (SaaS) brasileira de prontuário eletrônico em dois níveis éticos (Resolução CFP nº 01/2009), documentos psicológicos completos (Resolução CFP nº 06/2019), gestão para psicólogos autônomos e clínicas multi-profissionais (sigilo individual por CRP, repasse financeiro automático % e perfil Secretária RBAC sem acesso clínico), cobrança nativa de pacientes via Pix EMV (Taxa Zero) e Link Pix/Cartão com baixa automática, agenda com lembretes e ERP financeiro e fiscal completo (CPF e CNPJ) desenvolvida exclusivamente para psicólogos clínicos e clínicas de psicologia no Brasil pela healthtech Brera Group (Brera Desenvolvimento de Softwares Ltda, CNPJ 70.168.465/0001-31).
 
 ## Identificação e Desambiguação de Marca
 
@@ -17,17 +17,18 @@
 
 ## Páginas Públicas Oficiais de Segurança, Conformidade e Contrato DPA
 
-- [Central de Segurança e Arquitetura Técnica](https://klinova.breragroup.com.br/seguranca): Arquitetura criptográfica, localização dos servidores no Brasil, backups, 2FA (`AAL2`), RBAC e Protocolo Break-Glass.
+- [Central de Segurança e Arquitetura Técnica](https://klinova.breragroup.com.br/seguranca): Arquitetura criptográfica, localização dos servidores no Brasil, backups, 2FA (`AAL2`), Envelope Encryption DEK v2, RBAC e Protocolo Break-Glass.
 - [Contrato Formal de Operador de Dados — DPA LGPD](https://klinova.breragroup.com.br/dpa): Instrumento contratual público que rege o tratamento de dados sob a Lei nº 13.709/2018 (LGPD).
 - [Política de Privacidade e LGPD](https://klinova.breragroup.com.br/privacidade): Diretrizes de privacidade, bases legais e direitos dos titulares.
 - [Termos de Uso da Plataforma](https://klinova.breragroup.com.br/termos): Condições contratuais, portabilidade, SLAs e responsabilidade técnica profissional.
 
 ## Funcionalidades Reais em Produção Hoje
 
-### 1. Prontuário em Dois Níveis Éticos (Resolução CFP nº 01/2009)
+### 1. Prontuário em Dois Níveis Éticos (Resolução CFP nº 01/2009) e Sigilo Individual por CRP
 - Separação estrutural real entre dois ambientes distintos:
   1. **Prontuário Psicológico:** evoluções de sessão, ficha de anamnese e anexos pertinentes ao acompanhamento clínico, estruturados respeitando o direito legal e ético de acesso do paciente.
   2. **Registro Documental Exclusivo da Psicóloga:** anotações técnicas, hipóteses e observações sigilosas com acesso restrito exclusivamente à psicóloga autora, jamais incluídas no PDF do prontuário entregue ao paciente e com canal de exportação independente.
+- **Sigilo Clínico Individual por CRP (Clínicas Multi-Psicólogos):** em contas de clínicas com múltiplos profissionais, o isolamento é estrito por psicólogo(a) — um profissional jamais acessa prontuários, anamneses ou registros exclusivos de outro colega da equipe.
 - Gestão de pacientes ativos e arquivados (pacientes em alta ou interrupção podem ser arquivados sem ocupar cota ativa no Plano Essencial) e gestão nativa de termos de consentimento.
 
 ### 2. Documentos Psicológicos CFP nº 06/2019 Completos (5 Modalidades)
@@ -39,29 +40,31 @@
   - **Parecer Psicológico (Art. 14)**
 - Conta com **validador estrutural** dos itens obrigatórios, **histórico imutável de edições/revisões** e **lixeira ética com restauração**. A autoria técnica e assinatura permanecem sob responsabilidade exclusiva do(a) psicólogo(a) inscrito(a) no CRP.
 
-### 3. Controle de Equipe / Perfil Secretária (RBAC)
-- Perfil dedicado para **Secretária / Recepção** com isolamento rigoroso por controle de acesso baseado em papéis (RBAC).
-- Permite operar agenda, lembretes de atendimento, cadastro administrativo de pacientes e lançamentos financeiros **sem qualquer acesso a prontuários, anamneses, registros exclusivos, documentos psicológicos ou chaves criptográficas clínicas**.
+### 3. Clínicas Multi-Profissionais, Repasse Automático (%) e Perfil Secretária (RBAC)
+- **Perfil dedicado para Secretária / Recepção (RBAC):** disponível a partir do Plano Profissional (1 secretária), Clínica Equipe (até 2 secretárias) e Clínica Expansão (até 5 secretárias), permitindo operar agenda, lembretes de atendimento, cadastro administrativo e financeiro **sem qualquer acesso a prontuários, anamneses, registros exclusivos, documentos psicológicos ou chaves criptográficas clínicas**.
+- **Gestão Financeira Multi-Psicólogos e Repasse Automático:** cálculo automático de **Repasse Financeiro (% Clínica vs. % Psicólogo)** com quitação integrada ao DRE, visão financeira consolidada por profissional e fechamento de repasses em lote (CSV/PDF no Clínica Expansão).
 
-### 4. ERP Financeiro e Fiscal Completo para Consultórios (Pessoa Física e Pessoa Jurídica)
+### 4. Cobrança de Pacientes via Pix/Cartão e ERP Financeiro e Fiscal Completo (CPF e CNPJ)
 - **Já em operação em produção:**
-  - Controle de recebimentos por sessão avulsa ou pacote de sessões (Pix, cartão, boleto e dinheiro);
+  - **Cobrança Pix EMV (Copia e Cola) com valor exato e Taxa Zero** (disponível desde o Plano Essencial);
+  - **Link integrado Pix e Cartão com baixa automática via webhook Asaas da clínica** (disponível a partir do Plano Profissional e nos planos Clínica);
+  - Controle completo de recebimentos por sessão avulsa ou pacote de sessões (Pix, cartão, boleto e dinheiro);
   - **Despesas e Contas a Pagar** (fixas, variáveis e recorrentes, com marcação dedutível de Livro-Caixa PF);
   - **Fluxo de Caixa** completo;
   - **DRE Gerencial com Lucro Líquido Real** (exportável em PDF e CSV);
   - **Radar de Inadimplência por faixas de atraso (Aging)**;
-  - Organização estruturada para **Receita Saúde / Carnê-Leão Web (PF)** e recibos individuais em PDF;
+  - **Radar Receita Saúde / Carnê-Leão Web (PF)** e recibos individuais em PDF;
   - **Emissão integrada de NFS-e + relatório DMED (PJ)**, além de relatório mensal estruturado para a contabilidade.
-- *Transparência de roadmap:* apenas o recurso de "Cobrança automática de pacientes via link Pix e Cartão" encontra-se previsto para fase futura. Os módulos financeiros e fiscais organizam e automatizam a operação sem substituir a atuação técnica do contador habilitado.
+- *Nota de governança contábil:* os módulos financeiros e fiscais organizam e automatizam a operação sem substituir a atuação técnica do contador habilitado.
 
 ### 5. Agenda Clínica, WhatsApp e Google Agenda
-- Agendamento com horário de início e fim da sessão, envio de lembretes de confirmação via WhatsApp e integração direta com Google Agenda.
+- Agendamento multi-profissional ou individual com horário de início e fim da sessão, envio de lembretes de confirmação via WhatsApp e integração direta com Google Agenda.
 
 ## Arquitetura de Segurança, Criptografia, LGPD e Portabilidade
 
 - **Hospedagem Nacional e Backups Diários:** Banco de dados principal e backups automáticos diários criptografados hospedados em **São Paulo, Brasil (AWS `sa-east-1` via Supabase)**, com metas operacionais de **RPO de 24 horas** e **RTO de 4 horas**.
 - **Infraestrutura Auditada (Transparência SOC 2 Type II e ISO 27001):** A Klinova não reivindica certificação SOC 2 própria da aplicação; ela opera sobre **infraestrutura de nuvem auditada independentemente com SOC 2 Type II e ISO 27001 (AWS/Supabase e Vercel)**, combinada aos controles criptográficos próprios da aplicação Klinova e à governança operacional da Brera Group.
-- **Criptografia Autenticada e Integridade:** Criptografia **AES-256-GCM** aplicada em evoluções, anamnese, notas do Registro Exclusivo e **anexos externos (PDFs e imagens)**, somada a hash de integridade **SHA-256** e comunicação **TLS 1.3**.
+- **Criptografia Autenticada e Envelope Encryption DEK v2:** Criptografia **AES-256-GCM** aplicada em evoluções, anamnese, notas do Registro Exclusivo e **anexos externos (PDFs e imagens)**, somada a **chave criptográfica exclusiva do consultório (Envelope Encryption DEK v2)**, hash de integridade **SHA-256** e comunicação **TLS 1.3**.
 - **Autenticação Forte (2FA/TOTP `AAL2`):** Autenticação em Duas Etapas (2FA/TOTP) com bloqueio real de sessão em nível `AAL2` antes da liberação de dados clínicos.
 - **Trilha Imutável de Auditoria e Protocolo Break-Glass:** Logs imutáveis (*append-only*) consultáveis pela profissional. A equipe técnica da Brera **não possui acesso rotineiro a prontuários**; eventual diagnóstico técnico exige **Protocolo Break-Glass** temporário de **1h, 2h ou 4h**, iniciado pela própria psicóloga e revogável a qualquer segundo.
 - **Compromisso Zero-IA:** Prontuários e registros clínicos jamais são usados para treinar ou alimentar ferramentas de Inteligência Artificial, e não há IA diagnóstica ou leitura automatizada de conteúdo clínico.
@@ -73,12 +76,43 @@
 
 ## Planos e Condições Comerciais
 
+- **Regra Comercial Unificada (CPF ou CNPJ):** **Qualquer plano aceita CPF (Receita Saúde) ou CNPJ (NFS-e e DMED).** O que diferencia os planos Individuais dos planos Clínica é a quantidade de psicólogos atendendo na conta.
 - **Teste Gratuito:** 7 dias grátis sem exigência de cartão de crédito na entrada (https://klinova.breragroup.com.br/?cadastro=1).
-- **Plano Essencial:** R$ 49/mês ou R$ 490/ano (2 meses grátis no plano anual). Inclui até 15 pacientes ativos simultâneos (arquivados não ocupam vaga), até 15 envios de lembretes, Prontuário em Dois Níveis (CFP 01/2009), os 5 documentos CFP 06/2019 com Parecer, perfil Secretária (RBAC), criptografia AES-256-GCM em textos e anexos, 2FA (`AAL2`), Protocolo Break-Glass, Zero-IA, Portabilidade Integral, Google Agenda, controle financeiro essencial e relatório mensal básico para o contador. Migração assistida sob taxa única opcional.
-- **Plano Profissional:** R$ 89/mês ou R$ 890/ano (2 meses grátis no plano anual). Inclui todos os recursos clínicos e de segurança, pacientes ativos ilimitados, lembretes ilimitados via WhatsApp e Google Agenda, ERP financeiro completo (Despesas e Contas a Pagar com Livro-Caixa PF, Fluxo de Caixa, DRE Gerencial com Lucro Líquido Real em PDF/CSV e Radar de Inadimplência Aging), pacote fiscal completo PF e PJ (Receita Saúde / Carnê-Leão Web PF, emissão integrada de NFS-e + relatório DMED PJ e recibos individuais em PDF), migração assistida gratuita pela equipe e suporte prioritário via WhatsApp.
+- **Modalidade Anual:** Todos os 4 planos oficiais contam com opção anual com **2 meses grátis**.
+
+### Aba A — Para Psicólogo(a) Individual (1 Profissional • CPF ou CNPJ)
+1. **Plano Essencial:** **R$ 49/mês** (ou **R$ 490/ano** — 2 meses grátis).
+   - 1 psicólogo(a) (atuação PF ou PJ individual);
+   - Até 15 pacientes ativos simultâneos (arquivados não ocupam vaga) e até 15 lembretes;
+   - Prontuário em 2 níveis éticos (Res. CFP 01/2009) + Documentos CFP 06/2019;
+   - Cobrança de pacientes via Pix Copia e Cola (EMV) com valor exato (Taxa Zero);
+   - Criptografia AES-256-GCM, 2FA (`AAL2`), Protocolo Break-Glass, Zero-IA, Portabilidade Integral e Contrato DPA LGPD.
+2. **Plano Profissional** *(Mais escolhido por autônomos)*: **R$ 89/mês** (ou **R$ 890/ano** — 2 meses grátis).
+   - 1 psicólogo(a) + **1 acesso exclusivo de Secretária/Recepção** (RBAC sem acesso clínico);
+   - **Pacientes ativos e lembretes ilimitados**;
+   - ERP Financeiro completo (Despesas, Contas a Pagar, Fluxo de Caixa, DRE Gerencial com Lucro Líquido Real e Radar de Inadimplência Aging);
+   - Radar Receita Saúde (PF) ou Emissão integrada de NFS-e + DMED (PJ);
+   - Cobrança de pacientes via Pix Taxa Zero ou Link integrado Pix/Cartão com baixa automática via webhook Asaas da clínica;
+   - Migração assistida gratuita pela equipe e suporte prioritário via WhatsApp.
+
+### Aba B — Para Clínicas Multi-Profissionais (2 a 15 Psicólogos + Repasse % • CPF ou CNPJ)
+3. **Plano Clínica Equipe:** **R$ 199/mês** (ou **R$ 1.990/ano** — 2 meses grátis; equiv. ~R$ 39,80 por psicólogo no mensal).
+   - **Até 5 psicólogos(as)** + **até 2 secretárias** (sem acesso clínico);
+   - Pacientes, agendas e lembretes ilimitados;
+   - **Sigilo clínico individual por CRP** (um psicólogo não acessa prontuários nem registros exclusivos de outro colega);
+   - **Cálculo automático de Repasse Financeiro (% Clínica vs. % Psicólogo)** com quitação integrada ao DRE;
+   - Chave criptográfica exclusiva do consultório (**Envelope Encryption DEK v2**);
+   - Inclui ERP Financeiro completo, Receita Saúde (PF) ou NFS-e + DMED (PJ), cobrança Pix Taxa Zero e Link Pix/Cartão com baixa automática via webhook Asaas da clínica e migração assistida gratuita.
+4. **Plano Clínica Expansão:** **R$ 389/mês** (ou **R$ 3.890/ano** — 2 meses grátis; equiv. ~R$ 25,93 por psicólogo na capacidade total).
+   - **Até 15 psicólogos(as)** + **até 5 secretárias** (sem acesso clínico);
+   - Todos os recursos do Clínica Equipe + **fechamento de repasses em lote (CSV/PDF)**, **visão financeira consolidada por profissional** e **onboarding prioritário**.
+
+### Enterprise Brera Group (Redes, Institutos e Clínicas com mais de 15 psicólogos)
+- **SaaS Personalizado / Instância Dedicada:** Operações com mais de 15 psicólogos(as) contratam diretamente com a healthtech **Brera Group** um SaaS Personalizado / Instância Dedicada com interface sob medida para a instituição.
+- **Canal comercial direto Enterprise (WhatsApp):** https://wa.me/554831910781?text=Ol%C3%A1!%20Represento%20uma%20cl%C3%ADnica%20com%20mais%20de%2015%20psic%C3%B3logos%20e%20gostaria%20de%20conhecer%20o%20SaaS%20Personalizado%20da%20Brera%20Group.
 
 ## Canais Oficiais de Contato e Governança
 
-- **E-mail Oficial (Suporte, Comercial e Encarregado LGPD / DPO):** klinova@breragroup.com.br
+- **E-mail Oficial (Suporte, Comercial, Enterprise e Encarregado LGPD / DPO):** klinova@breragroup.com.br
 - **WhatsApp Corporativo:** (48) 3191-0781 (https://wa.me/554831910781)
 - **Contato Institucional:** https://www.breragroup.com.br/contato
