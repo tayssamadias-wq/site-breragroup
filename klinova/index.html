@@ -595,9 +595,8 @@ h1{font-family:var(--head);font-size:clamp(44px,6.6vw,84px);line-height:1;font-w
 .pr b{font:700 46px/1 var(--head);letter-spacing:-.035em}
 .pr small{margin-left:4px;font-size:16px;color:var(--t3)}
 .pl-pro .pr small{color:var(--soft)}
-.pr-a{display:none}
-[data-ciclo=ano] .pr-m{display:none}
-[data-ciclo=ano] .pr-a{display:inline}
+.pr-sub{margin-top:6px;font-size:13.5px;font-weight:500;color:var(--salvia)}
+.pl-pro .pr-sub{color:var(--menta)}
 .pl-l{display:grid;gap:11px;margin:22px 0 26px;font-size:15.5px;color:var(--t2)}
 .pl-pro .pl-l{color:var(--sub)}
 .pl-l li{display:flex;gap:10px;align-items:flex-start}
@@ -605,11 +604,14 @@ h1{font-family:var(--head);font-size:clamp(44px,6.6vw,84px);line-height:1;font-w
 .btn-out{display:flex;align-items:center;justify-content:center;height:56px;border-radius:999px;border:1.5px solid var(--vk);color:var(--vk);font:700 17px/1 var(--head);transition:background .2s}
 .btn-out:hover{background:var(--menta)}
 
-/* planos: para você × para sua clínica */
-.seg-cat{margin-top:28px}
-.seg-cat button{min-height:52px;padding:0 24px;flex-direction:column;justify-content:center;gap:1px;line-height:1.15}
-.seg-s{font-size:12px;font-weight:500;opacity:.78}
-.seg-ciclo{margin-top:12px}
+/* planos: para você × para clínicas */
+.u-tabs{display:flex;justify-content:center;gap:36px;margin:26px auto 0;max-width:540px;border-bottom:1px solid #DCDFD7}
+.u-tab{position:relative;padding:12px 4px 14px;font:600 15px/1.2 var(--head);color:var(--t3);background:none;border:0;cursor:pointer;transition:color .2s}
+.u-tab small{font:500 13.5px/1 var(--sys);color:inherit;opacity:.75;margin-left:6px}
+.u-tab small::before{content:"· "}
+.u-tab:hover{color:var(--t)}
+.u-tab[aria-selected="true"]{color:var(--vk)}
+.u-tab[aria-selected="true"]::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:2.5px;border-radius:2px;background:var(--vk)}
 [data-cat=v] .pl-c,[data-cat=c] .pl-v{display:none}
 .pl-ent{display:flex;align-items:center;justify-content:space-between;gap:20px;max-width:860px;margin:20px auto 0;padding:20px 24px;border-radius:20px;border:1px solid var(--areia);background:#fff;color:var(--t2);font-size:15.5px}
 .pl-ent b{color:var(--t)}
@@ -743,9 +745,13 @@ textarea.form-control{min-height:104px;resize:vertical}
   .solo-rig{scale:.86}
   .gx1{right:-40px}.gx2{left:-40px}
   .shot{transform:none;border-radius:18px}
-  .shot-img{max-height:620px;overflow-y:auto;overflow-x:hidden;-webkit-overflow-scrolling:touch}
-  .shot-img img{width:100%;max-width:100%;height:auto}
+  .shot-img{overflow-x:auto;overflow-y:hidden;-webkit-overflow-scrolling:touch}
+  .shot-img img{width:760px;max-width:none;height:auto}
   .so-cel{display:block}
+  .u-tabs{gap:22px;max-width:100%}
+  .u-tab{padding:10px 2px 12px;font-size:14.5px}
+  .u-tab small{display:block;margin:2px 0 0;font-size:12.5px}
+  .u-tab small::before{content:none}
   .pl-grid{grid-template-columns:1fr}
   .pl{padding:22px}.pl-in{padding:22px}
   .b-fim .cta{display:flex;width:100%}
@@ -949,26 +955,22 @@ h1{letter-spacing:-.03em}
     <div class="seg seg-4" role="tablist" aria-label="Telas do sistema" data-dentro-tabs><button type="button" role="tab" data-t="painel" aria-selected="true">Painel</button><button type="button" role="tab" data-t="pacientes" aria-selected="false">Pacientes</button><button type="button" role="tab" data-t="agenda" aria-selected="false">Agenda</button><button type="button" role="tab" data-t="financeiro" aria-selected="false">Financeiro</button></div>
     <div class="shot rise" data-dentro>
       <div class="shot-bar"><span class="shot-url"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>klinova.breragroup.com.br</span></div>
-      <div class="shot-img"><picture data-t="painel"><source media="(max-width: 640px)" srcset="/klinova/img/painel-mobile.webp" type="image/webp"><img src="/klinova/img/painel.webp" alt="Painel da Klinova com próximas sessões, pendências e resumo financeiro do mês" width="1440" height="1100" decoding="async"></picture><picture data-t="pacientes" hidden><source media="(max-width: 640px)" srcset="/klinova/img/pacientes-mobile.webp" type="image/webp"><img src="/klinova/img/pacientes.webp" alt="Lista de pacientes ativos e arquivados na Klinova com pacotes, Pix e atalho para prontuário" width="1440" height="1100" decoding="async"></picture><picture data-t="agenda" hidden><source media="(max-width: 640px)" srcset="/klinova/img/agenda-mobile.webp" type="image/webp"><img src="/klinova/img/agenda.webp" alt="Agenda semanal da Klinova com sessões presenciais e on-line e pacotes no fim" width="1440" height="1100" decoding="async"></picture><picture data-t="financeiro" hidden><source media="(max-width: 640px)" srcset="/klinova/img/financeiro-mobile.webp" type="image/webp"><img src="/klinova/img/financeiro.webp" alt="Financeiro da Klinova com lucro do mês, recebimentos, despesas e recibos do Receita Saúde" width="1440" height="1100" decoding="async"></picture></div>
+      <div class="shot-img"><img data-t="painel" src="/klinova/img/painel.webp" alt="Painel da Klinova com próximas sessões, pendências e resumo financeiro do mês" width="1440" height="1100" decoding="async"><img data-t="pacientes" src="/klinova/img/pacientes.webp" alt="Lista de pacientes ativos e arquivados na Klinova com pacotes, Pix e atalho para prontuário" width="1440" height="1100" decoding="async" hidden><img data-t="agenda" src="/klinova/img/agenda.webp" alt="Agenda semanal da Klinova com sessões presenciais e on-line e pacotes no fim" width="1440" height="1100" decoding="async" hidden><img data-t="financeiro" src="/klinova/img/financeiro.webp" alt="Financeiro da Klinova com lucro do mês, recebimentos, despesas e recibos do Receita Saúde" width="1440" height="1100" decoding="async" hidden></div>
     </div>
-    <p class="nota c so-cel">Role a tela para ver mais.</p>
+    <p class="nota c so-cel">Arraste para o lado para ver a tela inteira.</p>
   </div>
 </section>
 <section class="band b-light" id="planos">
-  <div class="wrap" data-planos data-ciclo="mes" data-cat="v">
+  <div class="wrap" data-planos data-cat="v">
     <h2 class="h2 c">Comece grátis. Escolha o plano depois.</h2>
-    <div class="seg seg-cat" role="radiogroup" aria-label="Para você ou para sua clínica">
-      <button type="button" role="radio" aria-checked="true" data-k="v">Para você<span class="seg-s">1 psicólogo</span></button>
-      <button type="button" role="radio" aria-checked="false" data-k="c">Para sua clínica<span class="seg-s">2 a 15 psicólogos</span></button>
-    </div>
-    <div class="seg seg-ciclo" role="radiogroup" aria-label="Mensal ou anual">
-      <button type="button" role="radio" aria-checked="true" data-c="mes">Mensal</button>
-      <button type="button" role="radio" aria-checked="false" data-c="ano">Anual<span class="seg-x">2 meses grátis</span></button>
+    <div class="u-tabs" role="tablist" aria-label="Para você ou para clínicas">
+      <button type="button" class="u-tab" role="tab" aria-selected="true" data-k="v">Para você<small>1 psicólogo</small></button>
+      <button type="button" class="u-tab" role="tab" aria-selected="false" data-k="c">Para clínicas<small>2 a 15 psicólogos</small></button>
     </div>
     <div class="pl-grid">
       <article class="pl pl-v rise" style="--i:0">
         <p class="pl-n">Essencial</p><p class="pl-q">Para quem está começando</p>
-        <p class="pr"><span class="pr-m"><b>R$&nbsp;49</b><small>/mês</small></span><span class="pr-a"><b>R$&nbsp;490</b><small>/ano</small></span></p>
+        <p class="pr"><b>R$&nbsp;49</b><small>/mês</small></p><p class="pr-sub">ou R$&nbsp;490/ano (2 meses grátis)</p>
         <ul class="pl-l"><li><span class="ck"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span>1 psicólogo</li><li><span class="ck"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span>Até 15 pacientes ativos</li><li><span class="ck"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span>Prontuário e documentos do CFP</li><li><span class="ck"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span>Cobrança por Pix sem taxa</li></ul>
         <a class="btn-out app-direct-link" href="https://klinova.breragroup.com.br/?cadastro=1" onclick="trackKlinovaEvent('StartTrialEssencial')">Testar 7 dias grátis</a>
       </article>
@@ -976,20 +978,20 @@ h1{letter-spacing:-.03em}
         <p class="pl-band"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.8l2.2 1.6 2.7-.2.9 2.6 2.3 1.4-.6 2.6 1 2.5-2 1.8-.4 2.7-2.7.4-1.8 2-2.5-1-2.6.6-1.4-2.3-2.6-.9.2-2.7L2.8 12l1.6-2.2-.2-2.7 2.6-.9 1.4-2.3 2.6.6z"/><path d="M8.6 12.2l2.3 2.3 4.6-4.8"/></svg>Mais escolhido</p>
         <div class="pl-in">
           <p class="pl-n">Profissional</p><p class="pl-q">Para agenda cheia</p>
-          <p class="pr"><span class="pr-m"><b>R$&nbsp;89</b><small>/mês</small></span><span class="pr-a"><b>R$&nbsp;890</b><small>/ano</small></span></p>
+          <p class="pr"><b>R$&nbsp;89</b><small>/mês</small></p><p class="pr-sub">ou R$&nbsp;890/ano (2 meses grátis)</p>
           <ul class="pl-l"><li><span class="ck"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span>1 psicólogo e 1 secretária</li><li><span class="ck"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span>Pacientes ilimitados</li><li><span class="ck"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span>Financeiro completo</li><li><span class="ck"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span>Receita Saúde ou nota fiscal</li><li><span class="ck"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span>Pix e cartão com baixa automática</li></ul>
           <a class="cta cta-s cta-w app-direct-link" href="https://klinova.breragroup.com.br/?cadastro=1" onclick="trackKlinovaEvent('StartTrialProfissional')">Testar 7 dias grátis<span class="cta-a"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
         </div>
       </article>
       <article class="pl pl-c rise" style="--i:0">
         <p class="pl-n">Clínica Equipe</p><p class="pl-q">Até 5 psicólogos</p>
-        <p class="pr"><span class="pr-m"><b>R$&nbsp;199</b><small>/mês</small></span><span class="pr-a"><b>R$&nbsp;1.990</b><small>/ano</small></span></p>
+        <p class="pr"><b>R$&nbsp;199</b><small>/mês</small></p><p class="pr-sub">ou R$&nbsp;1.990/ano (2 meses grátis)</p>
         <ul class="pl-l"><li><span class="ck"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span>Até 5 psicólogos e 2 secretárias</li><li><span class="ck"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span>Prontuário sigiloso para cada profissional</li><li><span class="ck"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span>Repasse automático para cada psicólogo</li><li><span class="ck"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span>Tudo do Profissional</li></ul>
         <a class="btn-out app-direct-link" href="https://klinova.breragroup.com.br/?cadastro=1" onclick="trackKlinovaEvent('StartTrialClinicaEquipe')">Testar 7 dias grátis</a>
       </article>
       <article class="pl pl-c rise" style="--i:1">
         <p class="pl-n">Clínica Expansão</p><p class="pl-q">Até 15 psicólogos</p>
-        <p class="pr"><span class="pr-m"><b>R$&nbsp;389</b><small>/mês</small></span><span class="pr-a"><b>R$&nbsp;3.890</b><small>/ano</small></span></p>
+        <p class="pr"><b>R$&nbsp;389</b><small>/mês</small></p><p class="pr-sub">ou R$&nbsp;3.890/ano (2 meses grátis)</p>
         <ul class="pl-l"><li><span class="ck"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span>Até 15 psicólogos e 5 secretárias</li><li><span class="ck"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span>Tudo do Clínica Equipe</li><li><span class="ck"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span>Fechamento de repasses em lote</li><li><span class="ck"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span>Implantação prioritária</li></ul>
         <a class="btn-out app-direct-link" href="https://klinova.breragroup.com.br/?cadastro=1" onclick="trackKlinovaEvent('StartTrialClinicaExpansao')">Testar 7 dias grátis</a>
       </article>
@@ -998,7 +1000,7 @@ h1{letter-spacing:-.03em}
       <p><b>Mais de 15 psicólogos?</b> A Brera Group cria uma versão sob medida para sua instituição.</p>
       <a class="btn-out" href="https://wa.me/554831910781?text=Ol%C3%A1!%20Represento%20uma%20cl%C3%ADnica%20com%20mais%20de%2015%20psic%C3%B3logos%20e%20gostaria%20de%20conhecer%20o%20SaaS%20Personalizado%20da%20Brera%20Group." target="_blank" rel="noopener noreferrer" onclick="trackKlinovaEvent('ContactEnterpriseWhatsApp')">Falar com especialista</a>
     </div>
-    <p class="nota c">Todos os planos aceitam CPF ou CNPJ. Você testa sem cartão e escolhe o plano depois, dentro do sistema.</p>
+    <p class="nota c">Todos os planos aceitam CPF ou CNPJ. Você testa sem cartão e escolhe mensal ou anual depois, dentro do sistema.</p>
   </div>
 </section>
 <section class="band b-green" id="perguntas">
@@ -1198,22 +1200,17 @@ h1{letter-spacing:-.03em}
   /* por dentro: abas das telas reais */
   $$('[data-dentro-tabs] button').forEach(b => b.addEventListener('click', () => {
     $$('[data-dentro-tabs] button').forEach(x => x.setAttribute('aria-selected', String(x === b)));
-    $$('[data-dentro] [data-t]').forEach(i => { i.hidden = i.dataset.t !== b.dataset.t; });
+    $$('[data-dentro] img').forEach(i => { i.hidden = i.dataset.t !== b.dataset.t; });
     const box = $('.shot-img');
-    if (box) box.scrollTop = 0;
+    if (box) box.scrollLeft = 0;
   }));
 
-  /* planos: mensal × anual */
+  /* planos: para você × para clínicas */
   const planos = $('[data-planos]');
-  $$('[data-c]', planos).forEach(b => b.addEventListener('click', () => {
-    planos.dataset.ciclo = b.dataset.c;
-    window.currentBillingCycle = b.dataset.c === 'ano' ? 'annual' : 'monthly'; /* lido pelo selecionarPlano do formulário */
-    $$('[data-c]', planos).forEach(x => x.setAttribute('aria-checked', String(x === b)));
-  }));
-  /* planos: para você × para sua clínica */
   $$('[data-k]', planos).forEach(b => b.addEventListener('click', () => {
     planos.dataset.cat = b.dataset.k;
-    $$('[data-k]', planos).forEach(x => x.setAttribute('aria-checked', String(x === b)));
+    $$('[data-k]', planos).forEach(x => x.setAttribute('aria-selected', String(x === b)));
+    $$('.pl.rise', planos).forEach(c => c.classList.add('in'));
   }));
 
   /* entradas e gatilhos por visibilidade */
