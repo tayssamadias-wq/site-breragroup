@@ -553,11 +553,18 @@ h1{font-family:var(--head);font-size:clamp(44px,6.6vw,84px);line-height:1;font-w
 [data-p=voce] .ac-f[data-for=voce],[data-p=sec] .ac-f[data-for=sec],[data-p=pac] .ac-f[data-for=pac],[data-p=eq] .ac-f[data-for=eq]{display:block}
 .drift{display:none}
 
-.feat-rev{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
-.solo{position:relative;display:flex;flex-direction:column;align-items:center;perspective:1600px}
-.solo-rig{position:relative;transform-style:preserve-3d;transform:rotateY(16deg) rotateX(8deg) rotateZ(-2deg)}
-.gx1{--z:110px;top:90px;right:-120px;animation:bob 6.4s ease-in-out infinite}
-.gx2{--z:140px;bottom:90px;left:-130px;animation:bob 7.2s ease-in-out -2s infinite}
+.feat-rev{grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr)}
+.solo{position:relative;display:flex;flex-direction:column;align-items:center}
+.solo-win{position:relative;width:100%;max-width:590px}
+.bwin{border-radius:14px;background:#fff;border:1px solid rgba(220,232,223,.22);box-shadow:0 30px 60px -24px rgba(4,16,9,.65);overflow:hidden}
+.bwin-bar{height:28px;background:#EEF0EB;border-bottom:1px solid #DDE1D8;display:flex;align-items:center;padding:0 12px;gap:10px}
+.bwin-dots{display:flex;gap:5px}
+.bwin-dots i{width:8px;height:8px;border-radius:50%;background:#CFD4C9;display:block}
+.bwin-url{flex:1;max-width:210px;margin:0 auto;padding-right:24px;height:18px;border-radius:6px;background:#fff;border:1px solid #DCE0D6;display:flex;align-items:center;justify-content:center;font:500 10.5px/1 var(--sys);color:#5A665D}
+.bwin img{display:block;width:100%;height:auto}
+.solo-win .glass{transform:none}
+.gx1{top:-26px;right:-18px}
+.gx2{bottom:-18px;left:-14px}
 
 /* nunca faz (faixa clara) */
 .nv-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:44px}
@@ -658,11 +665,14 @@ textarea.form-control{min-height:104px;resize:vertical}
 .b-fim .cta{margin:34px auto 0}
 .wpp{margin-top:18px;font-size:15px;color:var(--t2)}
 .wpp a{color:var(--vk);font-weight:600;text-decoration:underline;text-underline-offset:3px;text-decoration-color:rgba(22,66,39,.35)}
-.fan{position:relative;height:470px;margin-top:56px;perspective:1800px}
-.fan>div{position:absolute;top:0;left:50%;transform-style:preserve-3d}
-.fan-c{transform:translateX(-50%);z-index:3}
-.fan-l{transform:translateX(-118%) rotateY(26deg) translateY(70px) translateZ(-80px);z-index:1}
-.fan-r{transform:translateX(18%) rotateY(-26deg) translateY(70px) translateZ(-80px);z-index:1}
+.fan-desk{position:relative;max-width:1120px;height:430px;margin:52px auto 0}
+.fan-desk .bwin{border-color:#D5DBD1;box-shadow:0 28px 60px -24px rgba(15,46,28,.32)}
+.fd-c,.fd-l,.fd-r{position:absolute;top:0;left:50%}
+.fd-c{width:min(680px,90vw);transform:translateX(-50%);z-index:3}
+.fd-l{width:430px;top:56px;transform:translateX(-112%) rotate(-2.5deg);z-index:1;opacity:.9}
+.fd-r{width:430px;top:56px;transform:translateX(12%) rotate(2.5deg);z-index:1;opacity:.9}
+.fd-l .bwin-bar,.fd-r .bwin-bar{height:20px;padding:0 9px}
+.fd-l .bwin-dots i,.fd-r .bwin-dots i{width:6px;height:6px}
 
 /* rodapé */
 .foot{background:var(--pine);color:var(--ink);border-top:1px solid rgba(220,232,223,.08);padding:56px 0 40px}
@@ -697,6 +707,8 @@ textarea.form-control{min-height:104px;resize:vertical}
   .nv-grid{grid-template-columns:1fr}
   .foot-in{grid-template-columns:1fr 1fr}
   .foot-b{grid-column:1/-1}
+  .fd-l,.fd-r{width:320px;top:64px}
+  .fan-desk{height:380px}
 }
 @media (max-width:640px){
   .form-grid{grid-template-columns:1fr;padding:20px}
@@ -741,9 +753,9 @@ textarea.form-control{min-height:104px;resize:vertical}
   .acc-tabs button{font-size:12px;min-height:56px}
   .acc-l li{font-size:14px}
   .st{font-size:13px}
-  .solo{margin-top:12px}
-  .solo-rig{scale:.86}
-  .gx1{right:-40px}.gx2{left:-40px}
+  .solo{margin-top:26px}
+  .gx1{top:-26px;right:-8px;scale:.72}
+  .gx2{bottom:-18px;left:-8px;scale:.72}
   .shot{transform:none;border-radius:18px}
   .shot-img{overflow-x:auto;overflow-y:hidden;-webkit-overflow-scrolling:touch}
   .shot-img img{width:760px;max-width:none;height:auto}
@@ -755,11 +767,9 @@ textarea.form-control{min-height:104px;resize:vertical}
   .pl-grid{grid-template-columns:1fr}
   .pl{padding:22px}.pl-in{padding:22px}
   .b-fim .cta{display:flex;width:100%}
-  .fan{height:400px;margin-top:40px}
-  .fan .phone{scale:.78}
-  .fan-c{top:-30px}
-  .fan-l{transform:translateX(-96%) rotateY(26deg) translateY(50px) translateZ(-80px)}
-  .fan-r{transform:translateX(-4%) rotateY(-26deg) translateY(50px) translateZ(-80px)}
+  .fan-desk{height:245px;margin-top:36px}
+  .fd-c{width:94%}
+  .fd-l,.fd-r{display:none}
   .foot{padding-bottom:110px}
   .foot-in{grid-template-columns:1fr 1fr;gap:22px}
   .tabbar{display:grid;grid-template-columns:repeat(4,1fr);position:fixed;left:0;right:0;bottom:0;z-index:60;padding:6px 6px calc(6px + env(safe-area-inset-bottom));background:rgba(15,46,28,.94);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-top:1px solid rgba(220,232,223,.12);transition:transform .3s ease}
@@ -797,9 +807,6 @@ h1{letter-spacing:-.03em}
 .ph-real .ph-sig b{border-color:#F6F6F2;box-shadow:inset -6px 0 0 1px #0f2e1c,inset 0 0 0 1px #F6F6F2}
 .ph-real-body{height:calc(100% - 36px);overflow:hidden;background:var(--k-bg)}
 .ph-real-img{display:block;width:100%;height:auto}
-.solo-rig .ph-real-img{animation:rola 22s ease-in-out 1.8s infinite;--fim:-340px}
-.solo-rig:hover .ph-real-img{animation-play-state:paused}
-@media (prefers-reduced-motion:reduce){.solo-rig .ph-real-img{animation:none!important}}
 @media (max-width:640px){.g2{display:none}}
 </style>
 </head>
@@ -823,6 +830,7 @@ h1{letter-spacing:-.03em}
       <ul class="checks">
         <li><span class="ck"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span>Sem cartão de crédito</li>
         <li><span class="ck"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span>Cadastro em 2 minutos</li>
+        <li><span class="ck"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span>Direto no navegador, sem instalar nada</li>
         <li><span class="ck"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span>Dados protegidos no Brasil</li>
       </ul>
       <section class="docs-pop" aria-labelledby="cinco-docs">
@@ -922,9 +930,13 @@ h1{letter-spacing:-.03em}
 <section class="band b-green feat">
   <div class="wrap feat-in feat-rev">
     <div class="solo rise">
-      <div class="solo-rig"><div class="phone ph-s ph-real" role="img" aria-label="Tela do financeiro da Klinova no celular com lucro de dezembro, recebido, despesas e lançamentos com pacientes fictícios."><span class="ph-edge" style="--z:-1.3px"></span><span class="ph-edge" style="--z:-2.6px"></span><span class="ph-edge" style="--z:-3.9px"></span><span class="ph-edge" style="--z:-5.2px"></span><span class="ph-edge" style="--z:-6.5px"></span><span class="ph-edge" style="--z:-7.8px"></span><span class="ph-edge" style="--z:-9.1px"></span><span class="ph-edge" style="--z:-10.4px"></span><span class="ph-edge" style="--z:-11.7px"></span><span class="ph-edge" style="--z:-13.0px"></span><span class="ph-btn ph-b1"></span><span class="ph-btn ph-b2"></span><span class="ph-btn ph-b3"></span><div class="ph-glass"><div class="ph-screen"><div class="ph-bar"><span>9:41</span><span class="ph-sig"><i></i><i></i><i></i><i></i><b></b></span></div><div class="ph-real-body"><img class="ph-real-img" src="/klinova/img/financeiro-mobile.webp" alt="Tela de financeiro da Klinova no celular com lucro de dezembro e lançamentos" width="375" height="1400" decoding="async"></div></div></div><span class="ph-island"></span></div>
-        <div class="glass gx1" aria-hidden="true"><span class="stamp"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span><span><small>Receita Saúde</small><b>Mês fechado</b></span></div>
-        <div class="glass gx2" aria-hidden="true"><span><small>Lucro de dezembro</small><b>R$&nbsp;4.830,00</b></span></div>
+      <div class="solo-win">
+        <div class="bwin">
+          <div class="bwin-bar"><span class="bwin-dots"><i></i><i></i><i></i></span><span class="bwin-url">klinova.breragroup.com.br</span></div>
+          <img src="/klinova/img/financeiro.webp" alt="Tela de financeiro da Klinova no navegador com recebido no caixa, previsto, atraso e lote do Receita Saúde" width="1600" height="1025" decoding="sync">
+        </div>
+        <div class="glass gx1" aria-hidden="true"><span class="stamp"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span><span><small>Receita Saúde</small><b>100% conferido</b></span></div>
+        <div class="glass gx2" aria-hidden="true"><span><small>Resultado de dezembro</small><b>R$&nbsp;7.480,00</b></span></div>
       </div>
       <p class="nota c">Dados fictícios</p>
     </div>
@@ -955,7 +967,7 @@ h1{letter-spacing:-.03em}
     <div class="seg seg-4" role="tablist" aria-label="Telas do sistema" data-dentro-tabs><button type="button" role="tab" data-t="painel" aria-selected="true">Painel</button><button type="button" role="tab" data-t="pacientes" aria-selected="false">Pacientes</button><button type="button" role="tab" data-t="agenda" aria-selected="false">Agenda</button><button type="button" role="tab" data-t="financeiro" aria-selected="false">Financeiro</button></div>
     <div class="shot rise" data-dentro>
       <div class="shot-bar"><span class="shot-url"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>klinova.breragroup.com.br</span></div>
-      <div class="shot-img"><img data-t="painel" src="/klinova/img/painel.webp" alt="Painel da Klinova com próximas sessões, pendências e resumo financeiro do mês" width="1440" height="1100" decoding="async"><img data-t="pacientes" src="/klinova/img/pacientes.webp" alt="Lista de pacientes ativos e arquivados na Klinova com pacotes, Pix e atalho para prontuário" width="1440" height="1100" decoding="async" hidden><img data-t="agenda" src="/klinova/img/agenda.webp" alt="Agenda semanal da Klinova com sessões presenciais e on-line e pacotes no fim" width="1440" height="1100" decoding="async" hidden><img data-t="financeiro" src="/klinova/img/financeiro.webp" alt="Financeiro da Klinova com lucro do mês, recebimentos, despesas e recibos do Receita Saúde" width="1440" height="1100" decoding="async" hidden></div>
+      <div class="shot-img"><img data-t="painel" src="/klinova/img/painel.webp" alt="Painel da Klinova com próximas sessões, pendências e resumo financeiro do mês" width="1600" height="960" decoding="async"><img data-t="pacientes" src="/klinova/img/pacientes.webp" alt="Lista de pacientes ativos e arquivados na Klinova com pacotes, Pix e atalho para prontuário" width="1440" height="1100" decoding="async" hidden><img data-t="agenda" src="/klinova/img/agenda.webp" alt="Agenda semanal da Klinova com sessões presenciais e on-line e pacotes no fim" width="1440" height="1100" decoding="async" hidden><img data-t="financeiro" src="/klinova/img/financeiro.webp" alt="Financeiro da Klinova com lucro do mês, recebimentos, despesas e recibos do Receita Saúde" width="1600" height="1025" decoding="async" hidden></div>
     </div>
     <p class="nota c so-cel">Arraste para o lado para ver a tela inteira.</p>
   </div>
@@ -1108,10 +1120,10 @@ h1{letter-spacing:-.03em}
     <h2 class="h2 fin-h">Volte a pensar só no paciente.</h2>
     <a class="cta cta-g app-direct-link" href="https://klinova.breragroup.com.br/?cadastro=1" onclick="trackKlinovaEvent('StartTrialFinal')">Testar 7 dias grátis<span class="cta-a"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
     <p class="wpp">Prefere conversar antes? <a href="https://wa.me/554831910781">Chame a equipe no WhatsApp</a>.</p>
-    <div class="fan" aria-hidden="true">
-      <div class="fan-l"><div class="phone ph-s ph-real" role="img" aria-label="Agenda"><span class="ph-edge" style="--z:-1.3px"></span><span class="ph-edge" style="--z:-2.6px"></span><span class="ph-edge" style="--z:-3.9px"></span><span class="ph-edge" style="--z:-5.2px"></span><span class="ph-edge" style="--z:-6.5px"></span><span class="ph-edge" style="--z:-7.8px"></span><span class="ph-edge" style="--z:-9.1px"></span><span class="ph-edge" style="--z:-10.4px"></span><span class="ph-edge" style="--z:-11.7px"></span><span class="ph-edge" style="--z:-13.0px"></span><span class="ph-btn ph-b1"></span><span class="ph-btn ph-b2"></span><span class="ph-btn ph-b3"></span><div class="ph-glass"><div class="ph-screen"><div class="ph-bar"><span>9:41</span><span class="ph-sig"><i></i><i></i><i></i><i></i><b></b></span></div><div class="ph-real-body"><img class="ph-real-img" src="/klinova/img/agenda-mobile.webp" alt="" width="375" height="1400" decoding="async"></div></div></div><span class="ph-island"></span></div></div>
-      <div class="fan-c"><div class="phone ph-s ph-real" role="img" aria-label="Painel"><span class="ph-edge" style="--z:-1.3px"></span><span class="ph-edge" style="--z:-2.6px"></span><span class="ph-edge" style="--z:-3.9px"></span><span class="ph-edge" style="--z:-5.2px"></span><span class="ph-edge" style="--z:-6.5px"></span><span class="ph-edge" style="--z:-7.8px"></span><span class="ph-edge" style="--z:-9.1px"></span><span class="ph-edge" style="--z:-10.4px"></span><span class="ph-edge" style="--z:-11.7px"></span><span class="ph-edge" style="--z:-13.0px"></span><span class="ph-btn ph-b1"></span><span class="ph-btn ph-b2"></span><span class="ph-btn ph-b3"></span><div class="ph-glass"><div class="ph-screen"><div class="ph-bar"><span>9:41</span><span class="ph-sig"><i></i><i></i><i></i><i></i><b></b></span></div><div class="ph-real-body"><img class="ph-real-img" src="/klinova/img/painel-mobile.webp" alt="" width="375" height="1500" decoding="async"></div></div></div><span class="ph-island"></span></div></div>
-      <div class="fan-r"><div class="phone ph-s ph-real" role="img" aria-label="Pacientes"><span class="ph-edge" style="--z:-1.3px"></span><span class="ph-edge" style="--z:-2.6px"></span><span class="ph-edge" style="--z:-3.9px"></span><span class="ph-edge" style="--z:-5.2px"></span><span class="ph-edge" style="--z:-6.5px"></span><span class="ph-edge" style="--z:-7.8px"></span><span class="ph-edge" style="--z:-9.1px"></span><span class="ph-edge" style="--z:-10.4px"></span><span class="ph-edge" style="--z:-11.7px"></span><span class="ph-edge" style="--z:-13.0px"></span><span class="ph-btn ph-b1"></span><span class="ph-btn ph-b2"></span><span class="ph-btn ph-b3"></span><div class="ph-glass"><div class="ph-screen"><div class="ph-bar"><span>9:41</span><span class="ph-sig"><i></i><i></i><i></i><i></i><b></b></span></div><div class="ph-real-body"><img class="ph-real-img" src="/klinova/img/pacientes-mobile.webp" alt="" width="375" height="1400" decoding="async"></div></div></div><span class="ph-island"></span></div></div>
+    <div class="fan-desk" aria-hidden="true">
+      <div class="fd-l"><div class="bwin"><div class="bwin-bar"><span class="bwin-dots"><i></i><i></i><i></i></span></div><img src="/klinova/img/agenda.webp" alt="" width="1440" height="1100" decoding="sync"></div></div>
+      <div class="fd-r"><div class="bwin"><div class="bwin-bar"><span class="bwin-dots"><i></i><i></i><i></i></span></div><img src="/klinova/img/pacientes.webp" alt="" width="1440" height="1100" decoding="sync"></div></div>
+      <div class="fd-c"><div class="bwin"><div class="bwin-bar"><span class="bwin-dots"><i></i><i></i><i></i></span><span class="bwin-url">klinova.breragroup.com.br</span></div><img src="/klinova/img/painel.webp" alt="" width="1600" height="960" decoding="sync"></div></div>
     </div>
   </div>
 </section></main>
