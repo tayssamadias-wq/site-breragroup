@@ -3,6 +3,19 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- Google Tag (gtag.js) - Google Ads -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18657087412"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'AW-18657087412', {
+    'linker': {
+      'domains': ['breragroup.com.br', 'www.breragroup.com.br', 'klinova.breragroup.com.br'],
+      'accept_incoming': true
+    }
+  });
+</script>
 <title>Klinova | Software para Psicólogos e Clínicas por Brera Group</title>
 <meta name="description" content="Prontuário, documentos do CFP, agenda, cobrança por Pix e cartão e financeiro em um só lugar. Para psicólogos e clínicas. Teste 7 dias grátis, sem cartão." />
 <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
@@ -1275,7 +1288,23 @@ function selecionarPlano(plano) {
   }
 }
 
-/* Captura das UTMs da campanha e repasse pros botões que abrem o app */
+/* Captura das UTMs e parâmetros de clique (gclid/_gl) e repasse pros botões que abrem o app */
+function buildKlinovaAppUrl(baseHref) {
+  const fallback = baseHref || 'https://klinova.breragroup.com.br';
+  try {
+    const url = new URL(fallback, window.location.origin);
+    const params = new URLSearchParams(window.location.search);
+    params.forEach((val, key) => {
+      if (!url.searchParams.has(key)) {
+        url.searchParams.set(key, val);
+      }
+    });
+    return url.toString();
+  } catch (e) {
+    return fallback;
+  }
+}
+
 (function captureAndPropagateUTMs() {
   const params = new URLSearchParams(window.location.search);
   const utmKeys = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term'];
@@ -1285,12 +1314,10 @@ function selecionarPlano(plano) {
     if (val && input) input.value = val;
   });
 
-  const queryStr = params.toString();
-  if (queryStr) {
+  if (window.location.search) {
     document.querySelectorAll('a.app-direct-link').forEach(link => {
       const base = link.getAttribute('href') || 'https://klinova.breragroup.com.br';
-      const sep = base.includes('?') ? '&' : '?';
-      link.setAttribute('href', base + sep + queryStr);
+      link.setAttribute('href', buildKlinovaAppUrl(base));
     });
   }
 })();
@@ -1353,7 +1380,7 @@ function trackKlinovaEvent(eventName, payload) {
         formFeedback.style.display = 'block';
         formFeedback.innerHTML =
           '<strong>Recebemos seus dados com sucesso!</strong> Nossa equipe já foi acionada.<br>' +
-          '<a href="https://klinova.breragroup.com.br/?cadastro=1" target="_blank" rel="noopener noreferrer" style="display:inline-block;margin-top:8px;font-weight:700;text-decoration:underline;color:var(--klinova-green);">Clique aqui para abrir sua conta gratuita de 7 dias agora mesmo →</a>';
+          '<a class="app-direct-link" href="' + buildKlinovaAppUrl('https://klinova.breragroup.com.br/?cadastro=1') + '" target="_blank" rel="noopener" style="display:inline-block;margin-top:8px;font-weight:700;text-decoration:underline;color:var(--klinova-green);">Clique aqui para abrir sua conta gratuita de 7 dias agora mesmo →</a>';
         klinovaForm.reset();
       } else {
         formFeedback.style.display = 'block';

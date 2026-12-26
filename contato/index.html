@@ -3,6 +3,19 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- Google Tag (gtag.js) - Google Ads -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18657087412"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'AW-18657087412', {
+      'linker': {
+        'domains': ['breragroup.com.br', 'www.breragroup.com.br', 'klinova.breragroup.com.br'],
+        'accept_incoming': true
+      }
+    });
+  </script>
   <title>Contato Institucional — Brera Group</title>
   <meta name="description" content="Entre em contato com a equipe institucional da Brera Group para informações sobre o ecossistema de gestão em saúde, plataforma Klinova e parcerias." />
 
@@ -590,7 +603,7 @@
         <a href="https://www.breragroup.com.br/#ecossistema">Ecossistema</a>
         <a href="https://www.breragroup.com.br/klinova">Klinova</a>
         <a href="https://www.breragroup.com.br/contato" class="active-link">Contato</a>
-        <a href="https://klinova.breragroup.com.br" target="_blank" rel="noopener noreferrer" class="nav-cta">
+        <a href="https://klinova.breragroup.com.br" target="_blank" rel="noopener" class="nav-cta">
           Entrar no Klinova
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
             <path d="M7 17L17 7M17 7H7M17 7V17"/>
@@ -649,7 +662,7 @@
               <a href="https://www.breragroup.com.br/klinova" class="channel-link">
                 Conhecer planos e detalhes →
               </a>
-              <a href="https://klinova.breragroup.com.br/?cadastro=1" target="_blank" rel="noopener noreferrer" class="channel-link">
+              <a href="https://klinova.breragroup.com.br/?cadastro=1" target="_blank" rel="noopener" class="channel-link">
                 Criar conta grátis (7 dias) ↗
               </a>
             </div>
@@ -860,7 +873,7 @@
         const result = await response.json();
 
         if (response.status === 200 && result.success) {
-          formStatus.innerHTML = 'Recebemos suas informações com sucesso! Nossa equipe entrará em contato em breve.<br><a href="https://klinova.breragroup.com.br/?cadastro=1" target="_blank" rel="noopener noreferrer" style="display:inline-block;margin-top:8px;font-weight:700;text-decoration:underline;">Se preferir, crie sua conta gratuita de 7 dias agora mesmo →</a>';
+          formStatus.innerHTML = 'Recebemos suas informações com sucesso! Nossa equipe entrará em contato em breve.<br><a href="https://klinova.breragroup.com.br/?cadastro=1" target="_blank" rel="noopener" style="display:inline-block;margin-top:8px;font-weight:700;text-decoration:underline;">Se preferir, crie sua conta gratuita de 7 dias agora mesmo →</a>';
           formStatus.classList.add('success');
           form.reset();
         } else {
