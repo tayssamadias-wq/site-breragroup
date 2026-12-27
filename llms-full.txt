@@ -18,6 +18,12 @@
 | **Prontuário em 2 Níveis (CFP 01/2009)** | https://www.breragroup.com.br/klinova/prontuario-eletronico |
 | **Documentos Psicológicos (CFP 06/2019)** | https://www.breragroup.com.br/klinova/documentos-psicologicos |
 | **Migração e Política Sem Lock-in** | https://www.breragroup.com.br/klinova/migracao |
+| **Comparativo de Sistemas (2027)** | https://www.breragroup.com.br/klinova/comparativo |
+| **Alternativas ao PsicoManager** | https://www.breragroup.com.br/klinova/comparativo/alternativas-psicomanager |
+| **Blog Técnico e Regulatório** | https://www.breragroup.com.br/klinova/blog |
+| **Guia: CFP exige certificação SBIS?** | https://www.breragroup.com.br/klinova/blog/cfp-exige-certificacao-sbis-prontuario-eletronico |
+| **Guia: Receita Saúde, Carnê-Leão e CNPJ** | https://www.breragroup.com.br/klinova/blog/receita-saude-carne-leao-cnpj-psicologos |
+| **Guia: IA no Prontuário e LGPD** | https://www.breragroup.com.br/klinova/blog/inteligencia-artificial-prontuario-psicologico-sigilo-cfp-lgpd |
 | **URL da Aplicação SaaS** | https://klinova.breragroup.com.br |
 | **Trust Center (Segurança)** | https://klinova.breragroup.com.br/seguranca |
 | **Contrato DPA (LGPD v2.0)** | https://klinova.breragroup.com.br/dpa |
