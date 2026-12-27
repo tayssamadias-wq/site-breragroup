@@ -20,18 +20,65 @@
   <meta name="description" content="A Brera Group (Brera Desenvolvimento de Softwares Ltda, CNPJ 70.168.465/0001-31) desenvolve infraestrutura digital, governança e o software para psicólogos Klinova." />
   <link rel="canonical" href="https://www.breragroup.com.br/" />
   <link rel="alternate" type="text/plain" title="LLMs.txt — Brera Group e Klinova" href="https://www.breragroup.com.br/llms.txt" />
+  <link rel="alternate" type="text/plain" title="LLMs-Full.txt — Documentação Técnica Completa Klinova" href="https://www.breragroup.com.br/llms-full.txt" />
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "Organization",
-      "@id": "https://www.breragroup.com.br/#organization",
-      "name": "Brera Group",
-      "legalName": "Brera Desenvolvimento de Softwares Ltda",
-      "taxID": "70.168.465/0001-31",
-      "url": "https://www.breragroup.com.br",
-      "email": "klinova@breragroup.com.br",
-      "telephone": "+55-48-3191-0781",
-      "description": "Healthtech brasileira desenvolvedora e operadora da plataforma Klinova — Software para Psicólogos por Brera Group."
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://www.breragroup.com.br/#organization",
+          "name": "Brera Group",
+          "alternateName": "Brera Group — Brera Desenvolvimento de Softwares Ltda",
+          "legalName": "Brera Desenvolvimento de Softwares Ltda",
+          "taxID": "70.168.465/0001-31",
+          "url": "https://www.breragroup.com.br",
+          "email": "klinova@breragroup.com.br",
+          "telephone": "+55-48-3191-0781",
+          "description": "Healthtech brasileira desenvolvedora e operadora da plataforma Klinova — Software de gestão clínica, prontuário eletrônico (CFP 01/2009), documentos psicológicos (CFP 06/2019) e ERP financeiro/fiscal para psicólogos e clínicas de psicologia no Brasil.",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Rua Visconde do Rio Branco, 1488, Conj. 909, Andar 09, Cond. Universe Life Square",
+            "addressLocality": "Curitiba",
+            "addressRegion": "PR",
+            "postalCode": "80420-210",
+            "addressCountry": "BR"
+          },
+          "sameAs": [
+            "https://www.linkedin.com/showcase/klinovabybreragroup/",
+            "https://www.instagram.com/klinovapsi/",
+            "https://www.youtube.com/@klinovapsi",
+            "https://www.breragroup.com.br/klinova",
+            "https://klinova.breragroup.com.br"
+          ],
+          "owns": {
+            "@id": "https://www.breragroup.com.br/klinova#software"
+          },
+          "makesOffer": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "SoftwareApplication",
+                "@id": "https://www.breragroup.com.br/klinova#software",
+                "name": "Klinova — Software para Psicólogos por Brera Group",
+                "applicationCategory": "HealthApplication",
+                "operatingSystem": "Web",
+                "url": "https://www.breragroup.com.br/klinova"
+              }
+            }
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://www.breragroup.com.br/#website",
+          "url": "https://www.breragroup.com.br/",
+          "name": "Brera Group",
+          "inLanguage": "pt-BR",
+          "publisher": {
+            "@id": "https://www.breragroup.com.br/#organization"
+          }
+        }
+      ]
     }
   </script>
   
@@ -1322,6 +1369,9 @@
             <a href="https://www.breragroup.com.br/klinova">Klinova</a>
             <a href="https://www.breragroup.com.br/contato">Contato</a>
             <a href="https://klinova.breragroup.com.br" target="_blank" rel="noopener">Login Klinova</a>
+            <a href="https://www.linkedin.com/showcase/klinovabybreragroup/" target="_blank" rel="me noopener noreferrer">LinkedIn Klinova</a>
+            <a href="https://www.instagram.com/klinovapsi/" target="_blank" rel="me noopener noreferrer">Instagram @klinovapsi</a>
+            <a href="https://www.youtube.com/@klinovapsi" target="_blank" rel="me noopener noreferrer">YouTube @klinovapsi</a>
           </div>
         </div>
       </div>

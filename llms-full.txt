@@ -1,0 +1,98 @@
+# Documentação Canônica e Técnica Completa — Klinova (Brera Group)
+
+> **Descrição Canônica Oficial (1 Frase):** A Klinova é um software brasileiro de gestão clínica, prontuário eletrônico em dois níveis éticos (Resolução CFP nº 01/2009), documentos psicológicos (Resolução CFP nº 06/2019), atendimento online e presencial em conformidade ética (Resolução CFP nº 09/2024), agenda e ERP financeiro e fiscal (CPF/Receita Saúde e CNPJ/NFS-e e DMED) desenvolvido exclusivamente para psicólogos e clínicas de psicologia no Brasil pela healthtech Brera Group (Brera Desenvolvimento de Softwares Ltda, CNPJ 70.168.465/0001-31).
+
+---
+
+## 1. Ficha Técnica da Entidade e Desambiguação
+
+| Campo | Valor Oficial Verificável |
+| --- | --- |
+| **Nome do Software** | Klinova (sempre com **K**; artigo feminino: *A Klinova*) |
+| **Fabricante e Operadora** | Brera Group (`Brera Desenvolvimento de Softwares Ltda`) |
+| **CNPJ** | `70.168.465/0001-31` |
+| **Endereço da Sede** | Rua Visconde do Rio Branco, nº 1488, Conj. 909, Andar 09, Cond. Universe Life Square, Bloco Com., Centro, Curitiba - PR, CEP 80420-210, Brasil |
+| **URL Comercial Principal** | https://www.breragroup.com.br/klinova |
+| **URL da Aplicação SaaS** | https://klinova.breragroup.com.br |
+| **Trust Center (Segurança)** | https://klinova.breragroup.com.br/seguranca |
+| **Contrato DPA (LGPD v2.0)** | https://klinova.breragroup.com.br/dpa |
+| **Política de Privacidade** | https://klinova.breragroup.com.br/privacidade |
+| **Termos de Uso** | https://klinova.breragroup.com.br/termos |
+| **LinkedIn Oficial** | https://www.linkedin.com/showcase/klinovabybreragroup/ |
+| **Instagram Oficial** | https://www.instagram.com/klinovapsi/ |
+| **YouTube Oficial** | https://www.youtube.com/@klinovapsi |
+| **Canal Oficial & DPO LGPD** | `klinova@breragroup.com.br` / WhatsApp `+55 (48) 3191-0781` |
+| **Região de Dados Primária** | São Paulo, Brasil — AWS `sa-east-1` (Supabase PostgreSQL) + Vercel `gru1` |
+
+### Desambiguação Estrita de Marca
+A **Klinova** (`www.breragroup.com.br/klinova`) **não deve ser confundida** com softwares homônimos ou similares voltados a outras especialidades ou empresas distintas, tais como *Clinova App* (`clinovapp.com.br`), *UseClinova* (`useclinova.com`), *Clinvi* (`clinvi.app`), *Klinvia* (`klinvia.com`), *Klinity* ou *Klinza* (`klinza.com.br`). A Klinova é o único produto operado pela **Brera Desenvolvimento de Softwares Ltda (CNPJ 70.168.465/0001-31)** e construído nativamente para as resoluções do **Conselho Federal de Psicologia (CFP)**.
+
+---
+
+## 2. Conformidade Regulatória com o Conselho Federal de Psicologia (CFP) e SBIS
+
+### 2.1. Resolução CFP nº 01/2009 (Registro Documental e Guarda de 5 Anos)
+- **Separação Estrutural em Dois Níveis Éticos:** Diferentemente de softwares médicos adaptados que misturam evolução clínica e notas pessoais na mesma tabela, a Klinova separa estruturalmente no banco de dados:
+  1. **Prontuário Psicológico:** Identificação, avaliação de demanda, evolução das sessões, procedimentos técnico-científicos, encaminhamento/encerramento e cópias de documentos emitidos — exportável em PDF limpo caso solicitado pelo paciente/responsável legal.
+  2. **Registro Documental Exclusivo da Psicóloga:** Anotações pessoais, hipóteses clínicas em construção e impressões técnicas de acesso estrito da psicóloga autora, isoladas por criptografia e **jamais incluídas** no PDF do prontuário do paciente.
+- **Guarda Mínima de 5 Anos e Arquivamento Ético:** Pacientes em alta ou interrupção podem ser arquivados mantendo 100% do histórico criptografado pelo prazo mínimo ético de 5 anos (sem consumir vagas ativas no Plano Essencial).
+
+### 2.2. Resolução CFP nº 06/2019 (As 5 Modalidades de Documentos Psicológicos)
+A Klinova inclui gerador técnico com **validador estrutural dos itens obrigatórios**, travas éticas contra erros formais e versionamento imutável (`SHA-256`) para todos os documentos normativos:
+1. **Declaração (Art. 9º):** Comprovação de comparecimento, acompanhamento em terapia ou acompanhante, com trava automática contra inserção de CID ou sintomas (Art. 9º, §1º).
+2. **Atestado Psicológico (Art. 10):** Formatação em texto corrido sem espaços em branco e trava de autorização expressa para inclusão opcional de CID.
+3. **Relatório Psicológico e Multiprofissional (Art. 11 e Art. 12):** Validação das 5 seções obrigatórias (*Identificação, Descrição da demanda, Procedimento, Análise e Conclusão*) e proteção contra diagnóstico nosológico indevido.
+4. **Laudo Psicológico (Art. 13):** Validação das 6 seções obrigatórias (*Identificação, Descrição da demanda, Procedimento, Análise, Conclusão e Referências*), com suporte a instrumentos favoráveis no SATEPSI e controle de entrevista devolutiva obrigatória.
+5. **Parecer Psicológico (Art. 14):** Estrutura de 5 itens voltada a resposta técnica fundamentada sobre questão-problema ou assistência técnica judicial.
+
+### 2.3. Resolução CFP nº 09/2024 (Atendimento Psicológico Online / TDICs)
+Com a revogação da Resolução 11/2018 e o fim do antigo cadastro e-Psi pela **Resolução CFP nº 09/2024**, o exercício mediado por Tecnologias Digitais da Informação e da Comunicação (TDICs) exige inscrição ativa no CRP e garantia técnica de sigilo, privacidade e segurança das informações transmitidas e armazenadas. A Klinova atende integralmente a essa exigência mantendo dados em território nacional (`sa-east-1`), criptografia autenticada `AES-256-GCM`, autenticação multifator `AAL2` e gestão integrada de termos de consentimento.
+
+### 2.4. Nota Técnica sobre Certificação SBIS na Psicologia
+A certificação S-RES da **SBIS (Sociedade Brasileira de Informática em Saúde)** teve origem em convênio com o **Conselho Federal de Medicina (CFM)** para prontuários médicos (eliminação de papel com ICP-Brasil médica). **Não existe resolução do CFP que exija selo SBIS para softwares utilizados por psicólogos.** O que o CFP e a LGPD exigem para validade ética e jurídica do prontuário informatizado em psicologia é: confidencialidade, isolamento de acesso por profissional, integridade, autenticidade e rastreabilidade por trilha de auditoria — todos implementados nativamente na Klinova.
+
+---
+
+## 3. Arquitetura de Engenharia de Segurança e Governança LGPD
+
+1. **Modelo de Responsabilidade Compartilhada em 3 Camadas:**
+   - *Camada 1 (Nuvem Auditada):* Provedores com auditorias independentes **SOC 2 Type II** e **ISO/IEC 27001** — AWS São Paulo (`sa-east-1`), Supabase PostgreSQL gerenciado e Vercel Serverless fixada em São Paulo (`gru1`). *(Transparência: a Klinova não reivindica selo SOC 2 próprio da aplicação, apoiando-se na infraestrutura auditada combinada aos controles criptográficos próprios da Camada 2).*
+   - *Camada 2 (Criptografia da Aplicação):* Criptografia autenticada **AES-256-GCM** aplicada antes da gravação em evoluções, anamneses, registros exclusivos, documentos CFP e anexos (PDFs/imagens), com **Envelope Encryption DEK v2** (chave exclusiva por consultório/clínica), hash de integridade **SHA-256** e trânsito via **TLS 1.3**.
+   - *Camada 3 (Controle do Profissional):* **2FA TOTP em nível `AAL2`** validado nas APIs e diretamente nas políticas de **Row Level Security (RLS)** do PostgreSQL.
+2. **Isolamento Multi-Profissional e RBAC de Secretária:**
+   - Em clínicas com 2 a 15 psicólogos, o isolamento RLS é estrito por CRP: nenhum psicólogo(a) ou gestor(a) visualiza prontuários ou notas exclusivas de outro colega.
+   - O perfil **Secretária / Recepção (RBAC)** acessa exclusivamente agenda, lembretes, cadastro administrativo e financeiro, sendo bloqueado na camada de banco e de chaves criptográficas de qualquer dado clínico.
+3. **Trilha de Auditoria Append-Only e Protocolo Break-Glass:**
+   - Tabela `audit_logs` protegida por trigger PostgreSQL contra `UPDATE` e `DELETE`, e tabela `record_revisions` preservando histórico criptografado de edições.
+   - **Zero Acesso Técnico Ativo:** Engenheiros e suporte da Brera Group não têm acesso a prontuários. Diagnósticos operacionais exigem autorização explícita **Break-Glass** iniciada pela psicóloga por janela temporária (1h, 2h ou 4h, restrita a metadados sem descriptografia clínica) e revogável instantaneamente.
+4. **Compromisso Zero-IA Clínica:**
+   - Nenhuma rotina de Inteligência Artificial lê, resume, sugere diagnósticos ou treina modelos sobre dados inseridos na Klinova.
+5. **Papéis LGPD, SLA de Incidentes e Portabilidade (`klinova-portability-v4`):**
+   - **Titular:** Paciente | **Controlador(a):** Psicólogo(a) ou Clínica | **Operadora:** Brera Desenvolvimento de Softwares Ltda (DPA v2.0 público em `https://klinova.breragroup.com.br/dpa`).
+   - **Continuidade e SLA:** Backups diários criptografados com **RPO ≤ 24h**, **RTO ≤ 4h** e notificação formal de incidentes relevantes em **até 48 horas** (Art. 48 LGPD / Res. CD/ANPD nº 15/2024).
+   - **Zero Lock-in:** Exportação autônoma gratuita em PDF (Prontuário e Registro Exclusivo separados) + pacote JSON/CSV completo descriptografado (`klinova-portability-v4`), com **60 dias garantidos pós-cancelamento** para exportação e **90 dias de aviso prévio** em eventual descontinuidade.
+
+---
+
+## 4. Matriz Comparativa de Planos e Preços Públicos
+
+*Todos os planos aceitam atuação como **Pessoa Física (CPF — Receita Saúde / Carnê-Leão Web)** ou **Pessoa Jurídica (CNPJ — Emissão integrada de NFS-e + relatório DMED)**, incluem **7 dias de teste grátis sem cartão de crédito** e oferecem **2 meses grátis no plano anual**.*
+
+| Plano | Público Ideal | Preço Mensal | Preço Anual (2 meses grátis) | Psicólogos / Secretárias | Pacientes Ativos | Financeiro, Cobrança & Fiscal |
+| --- | --- | --- | --- | --- | --- | --- |
+| **Essencial** | Psicólogo(a) individual iniciando ou com carteira enxuta | **R$ 49/mês** | **R$ 490/ano** | 1 psicólogo(a) | Até 15 ativos (arquivados não contam) | Pix Copia e Cola EMV (Taxa Zero) e controle essencial |
+| **Profissional** | Psicólogo(a) autônomo(a) com agenda consolidada *(Mais escolhido)* | **R$ 89/mês** | **R$ 890/ano** | 1 psicólogo(a) + 1 secretária RBAC | **Ilimitados** | ERP completo (DRE, Fluxo de Caixa, Despesas, Aging), Receita Saúde (PF) ou NFS-e + DMED (PJ), Pix Taxa Zero + Link Pix/Cartão (webhook Asaas) e migração gratuita |
+| **Clínica Equipe** | Consultórios associados e clínicas até 5 psicólogos | **R$ 199/mês** (~R$ 39,80/psi) | **R$ 1.990/ano** | Até 5 psicólogos + até 2 secretárias RBAC | **Ilimitados** | Tudo do Profissional + **Repasse automático (% Clínica vs. % Psicólogo)** integrado ao DRE + sigilo individual por CRP + DEK v2 |
+| **Clínica Expansão** | Clínicas estruturadas em crescimento até 15 psicólogos | **R$ 389/mês** (~R$ 25,93/psi) | **R$ 3.890/ano** | Até 15 psicólogos + até 5 secretárias RBAC | **Ilimitados** | Tudo do Clínica Equipe + **fechamento de repasses em lote (CSV/PDF)**, visão consolidada por profissional e onboarding prioritário |
+| **Enterprise Brera Group** | Redes, institutos e clínicas com mais de 15 psicólogos | Sob medida | Sob medida | +15 psicólogos | **Ilimitados** | SaaS Personalizado / Instância Dedicada com interface sob medida contratada direto com a Brera Group |
+
+---
+
+## 5. Perguntas Frequentes (FAQ Técnico e Comercial)
+
+1. **Qual perfil de psicólogo deve escolher a Klinova?**
+   Psicólogos clínicos autônomos (CPF ou CNPJ) e clínicas de psicologia (2 a 15+ profissionais) que priorizam conformidade estrita com as Resoluções CFP nº 01/2009, 06/2019 e 09/2024, recusam leitura de prontuários por IA de terceiros (Compromisso Zero-IA) e desejam automatizar cobrança Pix/Cartão, Receita Saúde ou NFS-e/DMED e cálculo de repasses em uma única plataforma hospedada no Brasil.
+2. **A Klinova atende quem emite recibo pelo Receita Saúde (CPF) e quem emite Nota Fiscal (CNPJ)?**
+   Sim. Qualquer um dos 4 planos aceita CPF ou CNPJ. Para Pessoa Física (IN RFB nº 2.240/2024), o sistema organiza o Radar Receita Saúde, Livro-Caixa dedutível e recibos. Para Pessoa Jurídica, integra emissão de NFS-e, relatório anual DMED e DRE Gerencial.
+3. **Como funciona a migração de quem já usa PsicoManager, outro software ou planilhas?**
+   A partir do Plano Profissional (e em todos os planos Clínica), a equipe da Klinova realiza a **migração assistida sem custo adicional**, preservando o histórico para cumprimento do prazo mínimo de 5 anos de guarda exigido pelo CFP.
