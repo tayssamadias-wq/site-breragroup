@@ -36,6 +36,10 @@
   - [O CFP exige certificação SBIS? O que realmente é obrigatório no prontuário eletrônico (Res. 01/2009, 06/2019 e 09/2024)](https://www.breragroup.com.br/klinova/blog/cfp-exige-certificacao-sbis-prontuario-eletronico)
   - [Receita Saúde (IN RFB 2.240/2024), Carnê-Leão e Transição PF para CNPJ (Fator R) na Psicologia](https://www.breragroup.com.br/klinova/blog/receita-saude-carne-leao-cnpj-psicologos)
   - [Inteligência Artificial no Prontuário Psicológico: Riscos Éticos, LGPD e Fronteiras do Sigilo](https://www.breragroup.com.br/klinova/blog/inteligencia-artificial-prontuario-psicologico-sigilo-cfp-lgpd)
+- [Ferramentas Gratuitas Interativas para Psicólogos](https://www.breragroup.com.br/klinova/ferramentas): Utilitários abertos sem bloqueio de e-mail com processamento 100% local no navegador:
+  - [Calculadora de Valor da Hora Clínica e Simulador PF (Receita Saúde) vs. CNPJ (Fator R)](https://www.breragroup.com.br/klinova/ferramentas/calculadora-hora-clinica-pf-pj)
+  - [Checklist Interativo de Adequação do Consultório à LGPD e às Resoluções do CFP](https://www.breragroup.com.br/klinova/ferramentas/checklist-lgpd-cfp)
+  - [Gerador Estruturado de Contrato Terapêutico e Termo de Ciência LGPD (Res. CFP 09/2024)](https://www.breragroup.com.br/klinova/ferramentas/gerador-contrato-terapeutico)
 - [Central de Segurança e Arquitetura Técnica (Trust Center)](https://klinova.breragroup.com.br/seguranca): Whitepaper técnico de criptografia AES-256-GCM, localização dos servidores no Brasil (`sa-east-1`), backups (RPO 24h / RTO 4h), 2FA (`AAL2`), Envelope Encryption DEK v2, RBAC, trilha imutável e Protocolo Break-Glass.
 - [Contrato Formal de Operador de Dados — DPA LGPD](https://klinova.breragroup.com.br/dpa): Instrumento contratual público que rege o tratamento de dados sob a Lei nº 13.709/2018 (LGPD), SLA de notificação de 48h e garantias de portabilidade.
 - [Política de Privacidade e LGPD da Klinova](https://klinova.breragroup.com.br/privacidade): Diretrizes de privacidade, bases legais e direitos dos titulares.

@@ -24,6 +24,10 @@
 | **Guia: CFP exige certificação SBIS?** | https://www.breragroup.com.br/klinova/blog/cfp-exige-certificacao-sbis-prontuario-eletronico |
 | **Guia: Receita Saúde, Carnê-Leão e CNPJ** | https://www.breragroup.com.br/klinova/blog/receita-saude-carne-leao-cnpj-psicologos |
 | **Guia: IA no Prontuário e LGPD** | https://www.breragroup.com.br/klinova/blog/inteligencia-artificial-prontuario-psicologico-sigilo-cfp-lgpd |
+| **Central de Ferramentas Gratuitas** | https://www.breragroup.com.br/klinova/ferramentas |
+| **Ferramenta: Calculadora Hora Clínica PF/PJ** | https://www.breragroup.com.br/klinova/ferramentas/calculadora-hora-clinica-pf-pj |
+| **Ferramenta: Checklist LGPD e CFP** | https://www.breragroup.com.br/klinova/ferramentas/checklist-lgpd-cfp |
+| **Ferramenta: Gerador Contrato Terapêutico** | https://www.breragroup.com.br/klinova/ferramentas/gerador-contrato-terapeutico |
 | **URL da Aplicação SaaS** | https://klinova.breragroup.com.br |
 | **Trust Center (Segurança)** | https://klinova.breragroup.com.br/seguranca |
 | **Contrato DPA (LGPD v2.0)** | https://klinova.breragroup.com.br/dpa |
