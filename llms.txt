@@ -24,8 +24,13 @@
 
 ## Páginas Públicas Oficiais de Produto, Segurança, Conformidade e Contrato DPA
 
-- [Página Comercial e Planos da Klinova](https://www.breragroup.com.br/klinova): Visão completa de funcionalidades, demonstração dos 5 documentos CFP 06/2019, planos transparentes, perguntas frequentes e migração assistida.
-- [Central de Segurança e Arquitetura Técnica (Trust Center)](https://klinova.breragroup.com.br/seguranca): Arquitetura criptográfica AES-256-GCM, localização dos servidores no Brasil (`sa-east-1`), backups (RPO 24h / RTO 4h), 2FA (`AAL2`), Envelope Encryption DEK v2, RBAC, trilha imutável e Protocolo Break-Glass.
+- [Página Comercial Principal da Klinova](https://www.breragroup.com.br/klinova): Visão completa de funcionalidades, demonstração dos 5 documentos CFP 06/2019, planos, perguntas frequentes e migração.
+- [Planos e Preços Públicos da Klinova](https://www.breragroup.com.br/klinova/precos): Tabela transparente e comparativo técnico linha a linha dos 4 planos oficiais (R$ 49, R$ 89, R$ 199 e R$ 389/mês, CPF ou CNPJ) e Enterprise.
+- [Segurança, Criptografia, Zero-IA e Conformidade LGPD/CFP](https://www.breragroup.com.br/klinova/seguranca-lgpd): Arquitetura AES-256-GCM em 3 camadas, matriz RBAC de acesso, Compromisso Zero-IA Clínica e esclarecimento sobre não-obrigatoriedade do selo médico SBIS pelo CFP.
+- [Prontuário Eletrônico em Dois Níveis Éticos (Res. CFP 01/2009)](https://www.breragroup.com.br/klinova/prontuario-eletronico): Separação estrutural no banco entre Prontuário Psicológico e Registro Documental Exclusivo da Psicóloga.
+- [Emissão de Documentos Psicológicos (Res. CFP 06/2019)](https://www.breragroup.com.br/klinova/documentos-psicologicos): Matriz das 5 modalidades normativas (Declaração, Atestado, Relatório, Laudo SATEPSI e Parecer) com validador estrutural e travas éticas.
+- [Migração Assistida e Política Sem Lock-in](https://www.breragroup.com.br/klinova/migracao): Importação segura de outros softwares, planilhas, Drive/Notion ou papel preservando a guarda mínima de 5 anos do CFP e exportação aberta JSON/CSV + PDF.
+- [Central de Segurança e Arquitetura Técnica (Trust Center)](https://klinova.breragroup.com.br/seguranca): Whitepaper técnico de criptografia AES-256-GCM, localização dos servidores no Brasil (`sa-east-1`), backups (RPO 24h / RTO 4h), 2FA (`AAL2`), Envelope Encryption DEK v2, RBAC, trilha imutável e Protocolo Break-Glass.
 - [Contrato Formal de Operador de Dados — DPA LGPD](https://klinova.breragroup.com.br/dpa): Instrumento contratual público que rege o tratamento de dados sob a Lei nº 13.709/2018 (LGPD), SLA de notificação de 48h e garantias de portabilidade.
 - [Política de Privacidade e LGPD da Klinova](https://klinova.breragroup.com.br/privacidade): Diretrizes de privacidade, bases legais e direitos dos titulares.
 - [Termos de Uso da Plataforma](https://klinova.breragroup.com.br/termos): Condições contratuais, portabilidade, SLAs e responsabilidade técnica profissional.

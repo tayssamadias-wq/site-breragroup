@@ -13,6 +13,11 @@
 | **CNPJ** | `70.168.465/0001-31` |
 | **Endereço da Sede** | Rua Visconde do Rio Branco, nº 1488, Conj. 909, Andar 09, Cond. Universe Life Square, Bloco Com., Centro, Curitiba - PR, CEP 80420-210, Brasil |
 | **URL Comercial Principal** | https://www.breragroup.com.br/klinova |
+| **Planos e Preços Públicos** | https://www.breragroup.com.br/klinova/precos |
+| **Segurança, Zero-IA e LGPD** | https://www.breragroup.com.br/klinova/seguranca-lgpd |
+| **Prontuário em 2 Níveis (CFP 01/2009)** | https://www.breragroup.com.br/klinova/prontuario-eletronico |
+| **Documentos Psicológicos (CFP 06/2019)** | https://www.breragroup.com.br/klinova/documentos-psicologicos |
+| **Migração e Política Sem Lock-in** | https://www.breragroup.com.br/klinova/migracao |
 | **URL da Aplicação SaaS** | https://klinova.breragroup.com.br |
 | **Trust Center (Segurança)** | https://klinova.breragroup.com.br/seguranca |
 | **Contrato DPA (LGPD v2.0)** | https://klinova.breragroup.com.br/dpa |

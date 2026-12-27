@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18657087412"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'AW-18657087412', {
+      'linker': {
+        'domains': ['breragroup.com.br', 'www.breragroup.com.br', 'klinova.breragroup.com.br'],
+        'accept_incoming': true
+      }
+    });
+  </script>
+  <title>Migração de Prontuários e Portabilidade sem Lock-in | Klinova para Psicólogos</title>
+  <meta name="description" content="Como migrar cadastros e prontuários de outro sistema (PsicoManager e similares), planilhas, Google Drive ou Notion para a Klinova preservando a guarda mínima de 5 anos do CFP." />
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+  <meta name="author" content="Brera Group (Brera Desenvolvimento de Softwares Ltda, CNPJ 70.168.465/0001-31)" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:site_name" content="Klinova por Brera Group" />
+  <meta property="og:title" content="Migração Assistida de Prontuários e Portabilidade sem Lock-in | Klinova" />
+  <meta property="og:description" content="Traga seus dados de planilhas, Drive/Notion ou outro software com apoio gratuito da nossa equipe e garantia contratual de exportação sem lock-in." />
+  <meta property="og:url" content="https://www.breragroup.com.br/klinova/migracao" />
+  <meta property="og:image" content="https://www.breragroup.com.br/klinova/img/og-klinova.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Migração de Prontuários e Portabilidade sem Lock-in | Klinova" />
+  <meta name="twitter:description" content="Migração assistida gratuita a partir do Plano Profissional e exportação completa em PDF e JSON/CSV." />
+  <meta name="twitter:image" content="https://www.breragroup.com.br/klinova/img/og-klinova.png" />
+  <link rel="canonical" href="https://www.breragroup.com.br/klinova/migracao" />
+  <link rel="alternate" type="text/plain" title="LLMs.txt — Klinova" href="https://www.breragroup.com.br/llms.txt" />
+  <link rel="alternate" type="text/plain" title="LLMs-Full.txt — Documentação Completa Klinova" href="https://www.breragroup.com.br/llms-full.txt" />
+  <link rel="icon" href="/klinova/img/simbolo-verde.png" />
+  <link rel="apple-touch-icon" href="/klinova/img/simbolo-verde.png" />
+  <meta name="theme-color" content="#0f2e1c" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,500;9..40,600;9..40,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/klinova/hub.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Brera Group", "item": "https://www.breragroup.com.br/" },
+          { "@type": "ListItem", "position": 2, "name": "Klinova", "item": "https://www.breragroup.com.br/klinova" },
+          { "@type": "ListItem", "position": 3, "name": "Migração e Portabilidade", "item": "https://www.breragroup.com.br/klinova/migracao" }
+        ]
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://www.breragroup.com.br/klinova/migracao#webpage",
+        "url": "https://www.breragroup.com.br/klinova/migracao",
+        "name": "Migração Assistida de Prontuários Psicológicos e Política Sem Lock-in — Klinova",
+        "inLanguage": "pt-BR",
+        "about": { "@id": "https://www.breragroup.com.br/klinova#software" },
+        "publisher": { "@id": "https://www.breragroup.com.br/#organization" }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://www.breragroup.com.br/klinova/migracao#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Como migrar prontuários de outro sistema ou planilha para a Klinova sem violar o CFP?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Você exporta a base do software anterior ou planilha (CSV, Excel, JSON ou PDFs de histórico) e nossa equipe apoia a estruturação e importação segura sob sigilo contratual (DPA LGPD), preservando datas retroativas, fichas cadastrais e anexos para manter intacto o dever de guarda mínima de 5 anos previsto na Resolução CFP nº 01/2009."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "A migração assistida tem custo adicional?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Não. A migração assistida pela equipe da Klinova é 100% gratuita a partir do Plano Profissional (R$ 89/mês) e nos planos Clínica Equipe (R$ 199/mês) e Clínica Expansão (R$ 389/mês)."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Se eu cancelar a Klinova no futuro, como recebo meus prontuários de volta?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A Klinova adota política estrita de Zero Lock-in (formato klinova-portability-v4): a qualquer momento você exporta sozinho, sem depender do suporte e sem taxas, o PDF do Prontuário Psicológico, o PDF separado do Registro Documental Exclusivo e um pacote JSON/CSV completo e descriptografado com 100% dos pacientes, evoluções, anexos originais, agenda e financeiro. Após eventual cancelamento, você ainda tem 60 dias corridos garantidos em contrato para exportar tudo."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Quem usa prontuário em papel pode migrar gradualmente para a Klinova?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sim. A Resolução CFP nº 01/2009 autoriza tanto o meio físico quanto o informatizado. Você pode manter o arquivo físico trancado referente aos atendimentos passados (ou anexar digitalizações PDF criptografadas com AES-256-GCM dentro do cadastro do paciente na Klinova) e passar a registrar todas as novas sessões e documentos diretamente na plataforma."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <script>
+    !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+    n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+    document,'script','https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '1500722008787234');
+    fbq('track', 'PageView');
+    fbq('track', 'ViewContent', { content_name: 'Klinova Migracao e Portabilidade' });
+  </script>
+</head>
+<body>
+  <header class="nav">
+    <div class="nav-in">
+      <a class="logo" href="/klinova" aria-label="Klinova — Página inicial">
+        <img src="/klinova/img/logo-h-branco.png" alt="Klinova" width="128" height="30" />
+      </a>
+      <nav class="nav-l" aria-label="Navegação do produto">
+        <a href="/klinova/prontuario-eletronico">Prontuário CFP</a>
+        <a href="/klinova/documentos-psicologicos">Documentos 06/2019</a>
+        <a href="/klinova/seguranca-lgpd">Segurança e LGPD</a>
+        <a href="/klinova/precos">Preços</a>
+        <a href="/klinova/migracao" aria-current="page">Migração</a>
+      </nav>
+      <div class="nav-act">
+        <a class="btn-ghost app-direct-link" href="https://klinova.breragroup.com.br">Entrar</a>
+        <a class="cta cta-sm app-direct-link" href="https://klinova.breragroup.com.br/?cadastro=1" onclick="trackKlinovaEvent('StartTrialNavMigracao')">Testar 7 dias</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="p-hero">
+      <div class="wrap">
+        <nav class="crumbs" aria-label="Breadcrumb">
+          <a href="https://www.breragroup.com.br/">Brera Group</a><span>/</span>
+          <a href="/klinova">Klinova</a><span>/</span>
+          <strong style="color:#fff">Migração e Portabilidade sem Lock-in</strong>
+        </nav>
+        <span class="kicker">Transição Assistida • Guarda Ética Mínima de 5 Anos (Res. CFP nº 01/2009)</span>
+        <h1>Como migrar seus prontuários de outro sistema ou planilha sem risco ético?</h1>
+        <div class="direct-answer">
+          <p>Para trocar de software ou sair de controles improvisados (Excel, Google Drive, Notion ou papel) sem interromper sua agenda nem violar a <strong>guarda obrigatória de 5 anos da Resolução CFP nº 01/2009</strong>, a <strong>Klinova</strong> realiza a <strong>migração assistida gratuita</strong> a partir do Plano Profissional (R$ 89/mês) e em todos os planos Clínica, importando cadastros, histórico clínico e anexos sob cobertura do Contrato Formal DPA LGPD.</p>
+          <p>E na direção oposta, garantimos <strong>Zero Lock-in em contrato</strong>: você é sempre dono(a) do seu acervo e pode exportar 100% dos dados a qualquer momento em PDFs separados (Prontuário vs. Registro Exclusivo) e pacote estruturado descriptografado (<code>JSON/CSV</code>), com janela garantida de <strong>60 dias após eventual cancelamento</strong>.</p>
+        </div>
+        <div class="hero-actions">
+          <a class="cta" href="#solicitar-migracao">
+            Agendar migração assistida
+            <span class="cta-a"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </a>
+          <a class="btn-out btn-out-light app-direct-link" href="https://klinova.breragroup.com.br/?cadastro=1" onclick="trackKlinovaEvent('StartTrialHeroMigracao')">Ou abrir conta de teste agora</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="band b-white">
+      <div class="wrap">
+        <h2 class="h2">De onde você pode trazer seus dados hoje?</h2>
+        <p class="lead">Adaptamos a importação ao formato real em que seus registros estão guardados atualmente, sem exigir retrabalho manual paciente por paciente.</p>
+
+        <div class="tb-wrap">
+          <table class="tb">
+            <thead>
+              <tr>
+                <th>Origem Atual</th>
+                <th>O que conseguimos migrar / preservar</th>
+                <th>Como é feita a transição segura</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><b>Outros softwares de psicologia ou clínicas</b><br/><small>(PsicoManager, Feegow, Doctoralia, Terapize, etc.)</small></td>
+                <td>Cadastro completo de pacientes (CPF, contatos, responsável financeiro), histórico de evoluções exportadas (CSV/JSON/PDF) e documentos anexos.</td>
+                <td class="hi">Você solicita a exportação de portabilidade (direito garantido pela LGPD) no sistema atual e nossa equipe mapeia os campos diretamente para sua conta criptografada na Klinova.</td>
+              </tr>
+              <tr>
+                <td><b>Google Drive, Word, Docs ou Notion</b></td>
+                <td>Fichas de anamnese, evoluções por sessão, contratos terapêuticos e PDFs de laudos/atestados já emitidos.</td>
+                <td class="hi">Organizamos o cadastro estruturado dos pacientes ativos e arquivamos os documentos históricos como anexos cifrados com <code>AES-256-GCM</code> ou evoluções datadas.</td>
+              </tr>
+              <tr>
+                <td><b>Planilhas Excel / Google Sheets</b></td>
+                <td>Lista de pacientes ativos e inativos, valores acordados, pacotes de sessões e histórico financeiro/recibos.</td>
+                <td class="hi">Saneamento de colunas (CPF para Receita Saúde, telefone para WhatsApp) e carga estruturada em lote antes da sua primeira semana de atendimentos.</td>
+              </tr>
+              <tr>
+                <td><b>Prontuário em Papel (Pastas físicas)</b></td>
+                <td>Cadastro digital imediato da carteira ativa + anexação opcional de termos assinados ou sínteses digitalizadas.</td>
+                <td class="hi">Transição híbrida prevista na Res. CFP 01/2009: o acervo passado permanece guardado fisicamente por 5 anos (ou digitalizado em PDF cifrado) e as novas sessões nascem digitais.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="band b-light">
+      <div class="wrap">
+        <h2 class="h2">Compromisso Anti-Lock-in: você entra livre e sai livre</h2>
+        <div class="grid-3">
+          <article class="card">
+            <span class="card-tag">1 • Exportação Dupla Ética</span>
+            <h3>PDFs separados por nível de sigilo</h3>
+            <p>Exporte o <strong>Prontuário Psicológico</strong> pronto para eventual solicitação do paciente sem jamais misturar as anotações do seu <strong>Registro Documental Exclusivo</strong>, que possui exportação independente.</p>
+          </article>
+          <article class="card">
+            <span class="card-tag">2 • Padrão Aberto v4</span>
+            <h3>Pacote JSON/CSV + Anexos originais</h3>
+            <p>Diferente de sistemas que travam anexos ou entregam apenas relatórios resumidos, o pacote <code>klinova-portability-v4</code> entrega 100% do banco da sua clínica descriptografado e estruturado.</p>
+          </article>
+          <article class="card">
+            <span class="card-tag">3 • Garantia Contratual no DPA</span>
+            <h3>60 dias pós-cancelamento garantidos</h3>
+            <p>Formalizado na Cláusula 7.2 do nosso <a href="https://klinova.breragroup.com.br/dpa" style="color:var(--vk);font-weight:600;text-decoration:underline">Contrato DPA</a>: após encerrar uma assinatura, sua conta permanece 60 dias em modo seguro de leitura e exportação gratuita.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="band b-light2" id="solicitar-migracao">
+      <div class="wrap mg-grid">
+        <div>
+          <span class="card-tag">Atendimento Direto no WhatsApp</span>
+          <h2 class="h2" style="margin-top:12px">Solicite sua migração assistida para a Klinova</h2>
+          <p class="lead">Preencha os dados ao lado informando qual ferramenta ou planilha você utiliza hoje. Nossa equipe técnica analisa o formato e conduz a mudança com você sem interromper seus atendimentos da semana.</p>
+          <ul class="list-ck" style="margin-top:22px">
+            <li><span class="ck">✓</span><span><strong>Gratuita</strong> no Plano Profissional (R$ 89) e nos planos Clínica</span></li>
+            <li><span class="ck">✓</span><span>Operação coberta por acordo de confidencialidade e DPA LGPD</span></li>
+            <li><span class="ck">✓</span><span>Preferência por falar agora? Chame no <a href="https://wa.me/554831910781" target="_blank" rel="noopener noreferrer" style="color:var(--vk);font-weight:700;text-decoration:underline">WhatsApp (48) 3191-0781</a></span></li>
+          </ul>
+        </div>
+
+        <form id="klinovaForm" class="form-grid" action="https://api.web3forms.com/submit" method="POST">
+          <input type="hidden" name="access_key" value="6a7030ef-84bb-4b6d-a7b7-ff85afcae169" />
+          <input type="hidden" name="subject" value="Solicitação de Migração Assistida — Hub Klinova" />
+          <input type="hidden" name="from_name" value="Klinova Página Migração" />
+          <input type="hidden" name="origem_pagina" value="pagina_migracao_klinova" />
+          <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off" />
+          <input type="hidden" id="utm_source" name="utm_source" value="" />
+          <input type="hidden" id="utm_medium" name="utm_medium" value="" />
+          <input type="hidden" id="utm_campaign" name="utm_campaign" value="" />
+          <input type="hidden" id="utm_content" name="utm_content" value="" />
+          <input type="hidden" id="utm_term" name="utm_term" value="" />
+
+          <div class="form-group">
+            <label for="nome">Nome *</label>
+            <input type="text" id="nome" name="nome" class="form-control" placeholder="Seu nome completo" required />
+          </div>
+          <div class="form-group">
+            <label for="email">E-mail *</label>
+            <input type="email" id="email" name="email" class="form-control" placeholder="seu@email.com" required />
+          </div>
+          <div class="form-group">
+            <label for="whatsapp">WhatsApp *</label>
+            <input type="tel" id="whatsapp" name="whatsapp" class="form-control" placeholder="(DDD) 90000-0000" required />
+          </div>
+          <div class="form-group">
+            <label for="crp">CRP <span>opcional</span></label>
+            <input type="text" id="crp" name="crp" class="form-control" placeholder="Ex: 08/00000" />
+          </div>
+          <div class="form-group">
+            <label for="pacientes_ativos">Volume atual *</label>
+            <select id="pacientes_ativos" name="pacientes_ativos" class="form-control" required>
+              <option value="" disabled selected>Selecione</option>
+              <option value="Até 14 pacientes ativos">Até 14 pacientes ativos</option>
+              <option value="15 ou mais pacientes (Individual)">15 ou mais pacientes (Individual)</option>
+              <option value="Clínica Multi-Profissional (2 a 5 psicólogos)">Clínica (2 a 5 psicólogos)</option>
+              <option value="Clínica Expansão (6 a 15 psicólogos)">Clínica (6 a 15 psicólogos)</option>
+              <option value="Operação Enterprise (+15 psicólogos)">Mais de 15 psicólogos</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="plano_interesse">Plano de interesse *</label>
+            <select id="plano_interesse" name="plano_interesse" class="form-control" required>
+              <option value="" disabled selected>Selecione</option>
+              <option value="Profissional (R$ 89/mês)">Profissional · R$ 89/mês</option>
+              <option value="Profissional Anual (R$ 890/ano)">Profissional anual · R$ 890/ano</option>
+              <option value="Clínica Equipe (R$ 199/mês)">Clínica Equipe · R$ 199/mês</option>
+              <option value="Clínica Expansão (R$ 389/mês)">Clínica Expansão · R$ 389/mês</option>
+              <option value="Essencial (R$ 49/mês)">Essencial · R$ 49/mês</option>
+              <option value="Enterprise Brera Group (+15 psicólogos)">Enterprise (+15 psicólogos)</option>
+            </select>
+          </div>
+          <div class="form-group full">
+            <label for="ferramenta_atual">Qual sistema, planilha ou formato você usa hoje? *</label>
+            <input type="text" id="ferramenta_atual" name="ferramenta_atual" class="form-control" placeholder="Ex: PsicoManager, Planilha Google, Notion, Google Drive, Papel..." required />
+          </div>
+          <div class="form-group full">
+            <label for="maior_dor">Observações sobre sua migração <span>opcional</span></label>
+            <textarea id="maior_dor" name="maior_dor" class="form-control" placeholder="Ex: Quantidade aproximada de cadastros ou prazo desejado"></textarea>
+          </div>
+          <label class="consent-group">
+            <input type="checkbox" name="consentimento_lgpd" value="Aceito" required />
+            <span>Autorizo o contato da equipe Klinova por WhatsApp e e-mail conforme a <a href="https://klinova.breragroup.com.br/privacidade" target="_blank" rel="noopener noreferrer">Política de Privacidade</a>.</span>
+          </label>
+          <div class="form-group full">
+            <button type="submit" id="klinovaSubmitBtn" class="cta" style="width:100%;justify-content:center">Solicitar migração assistida</button>
+          </div>
+          <div id="formFeedback" class="f-fb" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </section>
+
+    <section class="band b-green" id="faq">
+      <div class="wrap faq-w">
+        <h2 class="h2 c">Dúvidas frequentes sobre migração e guarda documental</h2>
+        <div class="fq-l">
+          <details class="fq" open>
+            <summary>Como migrar prontuários de outro sistema ou planilha para a Klinova sem violar o CFP?</summary>
+            <p>Você exporta a base do software anterior ou planilha (CSV, Excel, JSON ou PDFs de histórico) e nossa equipe apoia a estruturação e importação segura sob sigilo contratual (DPA LGPD), preservando datas retroativas, fichas cadastrais e anexos para manter intacto o dever de guarda mínima de 5 anos previsto na Resolução CFP nº 01/2009.</p>
+          </details>
+          <details class="fq">
+            <summary>A migração assistida tem custo adicional?</summary>
+            <p>Não. A migração assistida pela equipe da Klinova é 100% gratuita a partir do Plano Profissional (R$ 89/mês) e nos planos Clínica Equipe (R$ 199/mês) e Clínica Expansão (R$ 389/mês).</p>
+          </details>
+          <details class="fq">
+            <summary>Se eu cancelar a Klinova no futuro, como recebo meus prontuários de volta?</summary>
+            <p>A Klinova adota política estrita de Zero Lock-in (formato klinova-portability-v4): a qualquer momento você exporta sozinho, sem depender do suporte e sem taxas, o PDF do Prontuário Psicológico, o PDF separado do Registro Documental Exclusivo e um pacote JSON/CSV completo e descriptografado com 100% dos pacientes, evoluções, anexos originais, agenda e financeiro. Após eventual cancelamento, você ainda tem 60 dias corridos garantidos em contrato para exportar tudo.</p>
+          </details>
+          <details class="fq">
+            <summary>Quem usa prontuário em papel pode migrar gradualmente para a Klinova?</summary>
+            <p>Sim. A Resolução CFP nº 01/2009 autoriza tanto o meio físico quanto o informatizado. Você pode manter o arquivo físico trancado referente aos atendimentos passados (ou anexar digitalizações PDF criptografadas com AES-256-GCM dentro do cadastro do paciente na Klinova) e passar a registrar todas as novas sessões e documentos diretamente na plataforma.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap foot-in">
+      <div>
+        <img class="foot-logo" src="/klinova/img/logo-h-branco.png" alt="Klinova" width="128" height="30" />
+        <p class="foot-s">Software brasileiro de gestão clínica, prontuário eletrônico CFP e ERP financeiro para psicólogos e clínicas, desenvolvido pela Brera Group.</p>
+        <a class="btn-ghost app-direct-link" href="https://klinova.breragroup.com.br/?cadastro=1">Testar 7 dias grátis</a>
+      </div>
+      <nav class="foot-c" aria-label="Produto e Módulos">
+        <b>Produto e Hub</b>
+        <a href="/klinova">Visão Geral da Klinova</a>
+        <a href="/klinova/prontuario-eletronico">Prontuário Eletrônico CFP</a>
+        <a href="/klinova/documentos-psicologicos">Documentos CFP 06/2019</a>
+        <a href="/klinova/precos">Planos e Preços</a>
+        <a href="/klinova/migracao">Migração Assistida</a>
+      </nav>
+      <nav class="foot-c" aria-label="Segurança e Conformidade">
+        <b>Segurança e LGPD</b>
+        <a href="/klinova/seguranca-lgpd">Segurança, Zero-IA e LGPD</a>
+        <a href="https://klinova.breragroup.com.br/seguranca">Trust Center (Arquitetura)</a>
+        <a href="https://klinova.breragroup.com.br/dpa">Contrato DPA LGPD v2.0</a>
+        <a href="https://klinova.breragroup.com.br/privacidade">Política de Privacidade</a>
+        <a href="https://klinova.breragroup.com.br/termos">Termos de Uso</a>
+      </nav>
+      <nav class="foot-c" aria-label="Canais Oficiais">
+        <b>Contato e Canais</b>
+        <a href="mailto:klinova@breragroup.com.br">klinova@breragroup.com.br</a>
+        <a href="https://wa.me/554831910781">WhatsApp (48) 3191-0781</a>
+        <a href="https://www.linkedin.com/showcase/klinovabybreragroup/" target="_blank" rel="me noopener noreferrer">LinkedIn Oficial</a>
+        <a href="https://www.instagram.com/klinovapsi/" target="_blank" rel="me noopener noreferrer">Instagram @klinovapsi</a>
+        <a href="https://www.youtube.com/@klinovapsi" target="_blank" rel="me noopener noreferrer">YouTube @klinovapsi</a>
+        <a href="https://www.breragroup.com.br/">Brera Group</a>
+      </nav>
+    </div>
+    <div class="wrap foot-x">
+      <span>© 2026 Brera Desenvolvimento de Softwares Ltda • CNPJ 70.168.465/0001-31 • Curitiba/PR</span>
+      <span>Dados hospedados em São Paulo, Brasil (AWS sa-east-1)</span>
+    </div>
+  </footer>
+  <script src="/klinova/hub.js"></script>
+</body>
+</html>

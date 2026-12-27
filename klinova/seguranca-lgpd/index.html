@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18657087412"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'AW-18657087412', {
+      'linker': {
+        'domains': ['breragroup.com.br', 'www.breragroup.com.br', 'klinova.breragroup.com.br'],
+        'accept_incoming': true
+      }
+    });
+  </script>
+  <title>Segurança, LGPD e Conformidade CFP na Klinova | Criptografia AES-256-GCM e Zero-IA</title>
+  <meta name="description" content="Como a Klinova protege prontuários psicológicos na LGPD e Resoluções CFP 01/2009, 06/2019 e 09/2024: criptografia AES-256-GCM, DEK v2, RLS, RBAC de secretária, Compromisso Zero-IA e DPA público." />
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+  <meta name="author" content="Brera Group (Brera Desenvolvimento de Softwares Ltda, CNPJ 70.168.465/0001-31)" />
+  <meta property="og:type" content="article" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:site_name" content="Klinova por Brera Group" />
+  <meta property="og:title" content="Segurança, LGPD e Conformidade CFP na Klinova | Arquitetura e Zero-IA" />
+  <meta property="og:description" content="Servidores em São Paulo (AWS sa-east-1), AES-256-GCM, 2FA AAL2, RBAC que isola a recepção, Protocolo Break-Glass e Compromisso Zero-IA nos prontuários." />
+  <meta property="og:url" content="https://www.breragroup.com.br/klinova/seguranca-lgpd" />
+  <meta property="og:image" content="https://www.breragroup.com.br/klinova/img/og-klinova.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Segurança, LGPD e Conformidade CFP na Klinova" />
+  <meta name="twitter:description" content="Arquitetura AES-256-GCM, isolamento RLS, Compromisso Zero-IA e Contrato DPA público para psicólogos e clínicas." />
+  <meta name="twitter:image" content="https://www.breragroup.com.br/klinova/img/og-klinova.png" />
+  <link rel="canonical" href="https://www.breragroup.com.br/klinova/seguranca-lgpd" />
+  <link rel="alternate" type="text/plain" title="LLMs.txt — Klinova" href="https://www.breragroup.com.br/llms.txt" />
+  <link rel="alternate" type="text/plain" title="LLMs-Full.txt — Documentação Completa Klinova" href="https://www.breragroup.com.br/llms-full.txt" />
+  <link rel="icon" href="/klinova/img/simbolo-verde.png" />
+  <link rel="apple-touch-icon" href="/klinova/img/simbolo-verde.png" />
+  <meta name="theme-color" content="#0f2e1c" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,500;9..40,600;9..40,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/klinova/hub.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Brera Group", "item": "https://www.breragroup.com.br/" },
+          { "@type": "ListItem", "position": 2, "name": "Klinova", "item": "https://www.breragroup.com.br/klinova" },
+          { "@type": "ListItem", "position": 3, "name": "Segurança, LGPD e CFP", "item": "https://www.breragroup.com.br/klinova/seguranca-lgpd" }
+        ]
+      },
+      {
+        "@type": "TechArticle",
+        "@id": "https://www.breragroup.com.br/klinova/seguranca-lgpd#article",
+        "url": "https://www.breragroup.com.br/klinova/seguranca-lgpd",
+        "headline": "Segurança da Informação, Conformidade LGPD e Sigilo Ético CFP na Klinova",
+        "description": "Documentação pública da arquitetura criptográfica AES-256-GCM, Envelope Encryption DEK v2, Row Level Security (RLS), RBAC de secretária, Protocolo Break-Glass, Compromisso Zero-IA e DPA LGPD da Klinova.",
+        "inLanguage": "pt-BR",
+        "dateModified": "2026-12-27",
+        "about": { "@id": "https://www.breragroup.com.br/klinova#software" },
+        "publisher": { "@id": "https://www.breragroup.com.br/#organization" }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://www.breragroup.com.br/klinova/seguranca-lgpd#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Onde ficam hospedados os prontuários da Klinova e qual criptografia é utilizada?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "O banco de dados principal e os backups diários criptografados ficam hospedados em território nacional, em São Paulo, Brasil (região AWS sa-east-1 via Supabase, com execução serverless Vercel em gru1). Evoluções, anamneses, registros exclusivos, documentos CFP e anexos são cifrados na camada de aplicação com AES-256-GCM, Envelope Encryption DEK v2 por consultório, hash de integridade SHA-256 e transporte TLS 1.3."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "A Klinova utiliza inteligência artificial para ler, resumir ou treinar modelos com prontuários?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Não. A Klinova opera sob Compromisso Zero-IA Clínica formalizado no Contrato DPA: nenhum relato de sessão, prontuário, registro documental exclusivo ou documento psicológico é enviado a APIs de LLMs, lido automaticamente ou utilizado para treinamento de modelos de inteligência artificial."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "A secretária ou outro psicólogo da mesma clínica consegue ver meus prontuários?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Não. O perfil de Secretária/Recepção sofre bloqueio simultâneo em três camadas (interface, endpoint criptográfico HTTP 403 e políticas Row Level Security do PostgreSQL), operando apenas agenda, lembretes, cadastro administrativo e financeiro. Em clínicas multi-profissionais, o isolamento também é estrito por CRP: um psicólogo jamais acessa prontuários ou registros exclusivos de outro colega."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "O Conselho Federal de Psicologia (CFP) exige certificação SBIS para prontuário eletrônico?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Não. A certificação S-RES da SBIS nasceu de um convênio com o Conselho Federal de Medicina (CFM) voltado a prontuários médicos. Não existe resolução do CFP que torne obrigatório o selo SBIS para psicólogos. O CFP (Resoluções nº 01/2009, 06/2019 e 09/2024) e a LGPD (Art. 46) exigem sigilo estrito, controle individual de acesso, integridade, autenticidade e trilha de auditoria — todos implementados nativamente na Klinova."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Quem é o Controlador e quem é a Operadora dos dados na LGPD ao usar a Klinova?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Nos termos do Art. 5º da Lei nº 13.709/2018 (LGPD), o paciente é o Titular dos dados sensíveis de saúde, o(a) psicólogo(a) ou clínica assinante é o(a) Controlador(a) ético(a) do acervo e a Brera Desenvolvimento de Softwares Ltda (CNPJ 70.168.465/0001-31) atua estritamente como Operadora, regida pelo Contrato Formal DPA público com SLA de notificação de incidentes em até 48 horas."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <script>
+    !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+    n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+    document,'script','https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '1500722008787234');
+    fbq('track', 'PageView');
+    fbq('track', 'ViewContent', { content_name: 'Klinova Seguranca e LGPD' });
+  </script>
+</head>
+<body>
+  <header class="nav">
+    <div class="nav-in">
+      <a class="logo" href="/klinova" aria-label="Klinova — Página inicial">
+        <img src="/klinova/img/logo-h-branco.png" alt="Klinova" width="128" height="30" />
+      </a>
+      <nav class="nav-l" aria-label="Navegação do produto">
+        <a href="/klinova/prontuario-eletronico">Prontuário CFP</a>
+        <a href="/klinova/documentos-psicologicos">Documentos 06/2019</a>
+        <a href="/klinova/seguranca-lgpd" aria-current="page">Segurança e LGPD</a>
+        <a href="/klinova/precos">Preços</a>
+        <a href="/klinova/migracao">Migração</a>
+      </nav>
+      <div class="nav-act">
+        <a class="btn-ghost app-direct-link" href="https://klinova.breragroup.com.br">Entrar</a>
+        <a class="cta cta-sm app-direct-link" href="https://klinova.breragroup.com.br/?cadastro=1" onclick="trackKlinovaEvent('StartTrialNavSeguranca')">Testar 7 dias</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="p-hero">
+      <div class="wrap">
+        <nav class="crumbs" aria-label="Breadcrumb">
+          <a href="https://www.breragroup.com.br/">Brera Group</a><span>/</span>
+          <a href="/klinova">Klinova</a><span>/</span>
+          <strong style="color:#fff">Segurança, LGPD e Conformidade CFP</strong>
+        </nav>
+        <span class="kicker">Engenharia de Proteção de Dados Sensíveis (Art. 5º, II e Art. 46 da LGPD)</span>
+        <h1>Como a Klinova protege o sigilo dos prontuários na LGPD e nas normas do CFP?</h1>
+        <div class="direct-answer">
+          <p>A <strong>Klinova</strong> protege registros psicológicos combinando <strong>hospedagem primária no Brasil (São Paulo, AWS <code>sa-east-1</code> via Supabase)</strong>, criptografia autenticada <strong>AES-256-GCM</strong> com chave exclusiva por consultório (<strong>Envelope Encryption DEK v2</strong>), autenticação em duas etapas <strong>2FA TOTP em nível <code>AAL2</code></strong> exigida diretamente no banco PostgreSQL (Row Level Security) e <strong>trilha de auditoria imutável</strong> com hash <code>SHA-256</code>.</p>
+          <p>Juridicamente e eticamente, a plataforma garante <strong>Compromisso Zero-IA Clínica</strong> (nenhum dado clínico é lido ou usado para treinar inteligências artificiais), <strong>Protocolo Break-Glass</strong> (nem a engenharia da Brera Group possui acesso rotineiro aos prontuários) e <strong>Contrato Formal DPA público</strong> alinhado à Lei nº 13.709/2018 (LGPD) e às Resoluções CFP nº 01/2009, 06/2019 e 09/2024.</p>
+        </div>
+        <div class="hero-actions">
+          <a class="cta app-direct-link" href="https://klinova.breragroup.com.br/?cadastro=1" onclick="trackKlinovaEvent('StartTrialHeroSeguranca')">
+            Testar ambiente seguro por 7 dias
+            <span class="cta-a"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </a>
+          <a class="btn-out btn-out-light" href="https://klinova.breragroup.com.br/seguranca">Ler Whitepaper Técnico (Trust Center)</a>
+          <a class="btn-out btn-out-light" href="https://klinova.breragroup.com.br/dpa">Abrir Contrato DPA v2.0</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="band b-light">
+      <div class="wrap">
+        <h2 class="h2">Arquitetura em 3 camadas e transparência sobre certificações</h2>
+        <p class="lead">Não usamos jargões vagos como "segurança bancária". Documentamos publicamente o que pertence à infraestrutura de nuvem, o que pertence à criptografia da aplicação e o que está sob controle exclusivo do(a) psicólogo(a).</p>
+
+        <div class="grid-3">
+          <article class="card">
+            <span class="card-tag">Camada 1 • Infraestrutura no Brasil</span>
+            <h3>Nuvem auditada SOC 2 Type II e ISO 27001</h3>
+            <p>O banco PostgreSQL e os backups diários operam em <strong>São Paulo (AWS <code>sa-east-1</code> via Supabase)</strong> e a camada serverless roda em São Paulo (<strong>Vercel <code>gru1</code></strong>). A Klinova não reivindica selo SOC 2 próprio da aplicação: operamos com transparência sobre provedores auditados independentemente com SOC 2 Type II e ISO/IEC 27001.</p>
+          </article>
+          <article class="card">
+            <span class="card-tag">Camada 2 • Criptografia Autenticada</span>
+            <h3>AES-256-GCM + Envelope Encryption DEK v2</h3>
+            <p>Antes de gravar no disco, evoluções, anamneses, registros exclusivos, documentos CFP e anexos (PDFs/imagens) são cifrados com <strong>AES-256-GCM</strong> (IV aleatório de 12 bytes + Auth Tag), vinculados à chave exclusiva da organização (DEK v2) e selados com hash <strong>SHA-256</strong>.</p>
+          </article>
+          <article class="card">
+            <span class="card-tag">Camada 3 • Soberania da Psicóloga</span>
+            <h3>2FA AAL2, RLS e Protocolo Break-Glass</h3>
+            <p>Políticas <strong>Row Level Security (RLS)</strong> exigem sessão multifator <code>AAL2</code> antes de retornar registros clínicos. Nossa equipe técnica opera sob <strong>Zero Acesso Ativo</strong>: diagnósticos operacionais dependem de autorização <em>Break-Glass</em> temporária (1h, 2h ou 4h) revogável a qualquer segundo por você.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="band b-white" id="controle-acesso">
+      <div class="wrap">
+        <h2 class="h2">Quem consegue acessar o quê dentro da Klinova?</h2>
+        <p class="lead">Em consultórios com secretária ou clínicas multi-profissionais, o sigilo ético é imposto no nível do banco de dados e das chaves criptográficas — nunca apenas escondendo botões na tela.</p>
+
+        <div class="tb-wrap">
+          <table class="tb">
+            <thead>
+              <tr>
+                <th>Camada de Dados</th>
+                <th class="hi">Psicólogo(a) Autor(a)</th>
+                <th>Outro Psicólogo da Clínica</th>
+                <th>Secretária / Recepção (RBAC)</th>
+                <th>Equipe Técnica Brera Group</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><b>Prontuário Psicológico (Evoluções, Anamnese e Anexos)</b></td>
+                <td class="hi"><span class="pill-ok">Acesso Total (2FA AAL2)</span></td>
+                <td><span class="pill-no">Bloqueado por CRP (RLS)</span></td>
+                <td><span class="pill-no">Bloqueado (RLS + HTTP 403)</span></td>
+                <td><span class="pill-no">Sem acesso clínico</span></td>
+              </tr>
+              <tr>
+                <td><b>Registro Documental Exclusivo (<code>exclusive_notes</code>)</b></td>
+                <td class="hi"><span class="pill-ok">Exclusivo Autora (separado do PDF do paciente)</span></td>
+                <td><span class="pill-no">Bloqueado</span></td>
+                <td><span class="pill-no">Bloqueado</span></td>
+                <td><span class="pill-no">Sem acesso clínico</span></td>
+              </tr>
+              <tr>
+                <td><b>Documentos Psicológicos (Res. CFP 06/2019)</b></td>
+                <td class="hi"><span class="pill-ok">Emissão e Histórico SHA-256</span></td>
+                <td><span class="pill-no">Bloqueado por CRP</span></td>
+                <td><span class="pill-no">Bloqueado</span></td>
+                <td><span class="pill-no">Sem acesso clínico</span></td>
+              </tr>
+              <tr>
+                <td><b>Agenda, Lembretes WhatsApp e Cadastro Administrativo</b></td>
+                <td class="hi"><span class="pill-ok">Acesso Total</span></td>
+                <td>Apenas própria agenda</td>
+                <td><span class="pill-ok">Operação Liberada</span></td>
+                <td>Metadados só via Break-Glass (1h–4h)</td>
+              </tr>
+              <tr>
+                <td><b>Cobrança Pix/Cartão e Fluxo Financeiro</b></td>
+                <td class="hi"><span class="pill-ok">Acesso Total / Próprio Repasse</span></td>
+                <td>Apenas próprias sessões</td>
+                <td><span class="pill-ok">Baixas e Cobranças</span></td>
+                <td>Metadados só via Break-Glass (1h–4h)</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="band b-light2" id="zero-ia-lgpd">
+      <div class="wrap">
+        <h2 class="h2">Compromisso Zero-IA Clínica, LGPD e Resoluções do CFP</h2>
+        <div class="grid-2">
+          <article class="card">
+            <span class="card-tag">Fronteira Ética Inegociável</span>
+            <h3>Por que a Klinova NÃO usa Inteligência Artificial nos prontuários?</h3>
+            <p>Enquanto diversos softwares enviam transcrições e relatos íntimos de sessões para APIs externas de LLMs, a Klinova adota uma postura estrita de proteção ao vínculo terapêutico: <strong>nenhuma IA lê evoluções, sugere hipóteses diagnósticas, resume falas ou treina modelos com dados dos seus pacientes</strong>. Essa vedação é cláusula contratual vinculante no nosso DPA.</p>
+          </article>
+          <article class="card">
+            <span class="card-tag">Lei nº 13.709/2018 (LGPD)</span>
+            <h3>Papéis jurídicos claros, backups (RPO/RTO) e SLA de 48h</h3>
+            <p>O paciente é o <strong>Titular</strong> (Art. 5º, V), você ou sua clínica atua como <strong>Controlador(a)</strong> (Art. 5º, VI) e a <strong>Brera Desenvolvimento de Softwares Ltda</strong> atua estritamente como <strong>Operadora</strong> sob <a href="https://klinova.breragroup.com.br/dpa" style="color:var(--vk);font-weight:600;text-decoration:underline">DPA público</a>, com backups diários (RPO ≤ 24h, RTO ≤ 4h) e SLA formal de notificação em até 48 horas (Res. CD/ANPD nº 15/2024).</p>
+          </article>
+          <article class="card">
+            <span class="card-tag">Resoluções CFP 01/2009, 06/2019 e 09/2024</span>
+            <h3>Adequação integral ao atendimento presencial e online (TDICs)</h3>
+            <p>Cumprimos a guarda mínima de 5 anos e separação em dois níveis (Res. 01/2009), estrutura obrigatória e versionamento dos 5 documentos (Res. 06/2019) e requisitos éticos de segurança digital para telepsicologia e TDICs após o fim do e-Psi (<strong>Res. CFP nº 09/2024</strong>).</p>
+          </article>
+          <article class="card">
+            <span class="card-tag">Esclarecimento Regulatório</span>
+            <h3>O CFP exige selo médico SBIS para prontuário de psicólogos?</h3>
+            <p><strong>Não.</strong> A certificação S-RES da SBIS foi instituída em convênio com o Conselho Federal de Medicina (CFM) para prontuários médicos. O CFP não exige selo SBIS: exige confidencialidade, isolamento de acesso, integridade (<code>SHA-256</code> / bloqueio pós-assinatura <code>is_locked</code>) e rastreabilidade (<code>audit_logs</code> append-only).</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="band b-green" id="faq">
+      <div class="wrap faq-w">
+        <h2 class="h2 c">Perguntas frequentes sobre segurança, LGPD e sigilo</h2>
+        <div class="fq-l">
+          <details class="fq" open>
+            <summary>Onde ficam hospedados os prontuários da Klinova e qual criptografia é utilizada?</summary>
+            <p>O banco de dados principal e os backups diários criptografados ficam hospedados em território nacional, em São Paulo, Brasil (região AWS sa-east-1 via Supabase, com execução serverless Vercel em gru1). Evoluções, anamneses, registros exclusivos, documentos CFP e anexos são cifrados na camada de aplicação com AES-256-GCM, Envelope Encryption DEK v2 por consultório, hash de integridade SHA-256 e transporte TLS 1.3.</p>
+          </details>
+          <details class="fq">
+            <summary>A Klinova utiliza inteligência artificial para ler, resumir ou treinar modelos com prontuários?</summary>
+            <p>Não. A Klinova opera sob Compromisso Zero-IA Clínica formalizado no Contrato DPA: nenhum relato de sessão, prontuário, registro documental exclusivo ou documento psicológico é enviado a APIs de LLMs, lido automaticamente ou utilizado para treinamento de modelos de inteligência artificial.</p>
+          </details>
+          <details class="fq">
+            <summary>A secretária ou outro psicólogo da mesma clínica consegue ver meus prontuários?</summary>
+            <p>Não. O perfil de Secretária/Recepção sofre bloqueio simultâneo em três camadas (interface, endpoint criptográfico HTTP 403 e políticas Row Level Security do PostgreSQL), operando apenas agenda, lembretes, cadastro administrativo e financeiro. Em clínicas multi-profissionais, o isolamento também é estrito por CRP: um psicólogo jamais acessa prontuários ou registros exclusivos de outro colega.</p>
+          </details>
+          <details class="fq">
+            <summary>O Conselho Federal de Psicologia (CFP) exige certificação SBIS para prontuário eletrônico?</summary>
+            <p>Não. A certificação S-RES da SBIS nasceu de um convênio com o Conselho Federal de Medicina (CFM) voltado a prontuários médicos. Não existe resolução do CFP que torne obrigatório o selo SBIS para psicólogos. O CFP (Resoluções nº 01/2009, 06/2019 e 09/2024) e a LGPD (Art. 46) exigem sigilo estrito, controle individual de acesso, integridade, autenticidade e trilha de auditoria — todos implementados nativamente na Klinova.</p>
+          </details>
+          <details class="fq">
+            <summary>Quem é o Controlador e quem é a Operadora dos dados na LGPD ao usar a Klinova?</summary>
+            <p>Nos termos do Art. 5º da Lei nº 13.709/2018 (LGPD), o paciente é o Titular dos dados sensíveis de saúde, o(a) psicólogo(a) ou clínica assinante é o(a) Controlador(a) ético(a) do acervo e a Brera Desenvolvimento de Softwares Ltda (CNPJ 70.168.465/0001-31) atua estritamente como Operadora, regida pelo Contrato Formal DPA público com SLA de notificação de incidentes em até 48 horas.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="band b-light">
+      <div class="wrap">
+        <h2 class="h2">Continue explorando o hub técnico da Klinova</h2>
+        <div class="hub-links">
+          <a class="hub-a" href="/klinova/prontuario-eletronico">
+            <b>Prontuário em 2 Níveis Éticos →</b>
+            <small>Entenda a separação física entre Prontuário e Registro Exclusivo.</small>
+          </a>
+          <a class="hub-a" href="/klinova/documentos-psicologicos">
+            <b>Documentos CFP 06/2019 →</b>
+            <small>Declaração, Atestado, Relatório, Laudo e Parecer validados.</small>
+          </a>
+          <a class="hub-a" href="/klinova/precos">
+            <b>Preços e Planos Públicos →</b>
+            <small>De R$ 49/mês (individual) a clínicas de 15+ psicólogos, CPF ou CNPJ.</small>
+          </a>
+          <a class="hub-a" href="/klinova/migracao">
+            <b>Migração e Portabilidade →</b>
+            <small>Migração assistida gratuita e exportação sem lock-in.</small>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap foot-in">
+      <div>
+        <img class="foot-logo" src="/klinova/img/logo-h-branco.png" alt="Klinova" width="128" height="30" />
+        <p class="foot-s">Software brasileiro de gestão clínica, prontuário eletrônico CFP e ERP financeiro para psicólogos e clínicas, desenvolvido pela Brera Group.</p>
+        <a class="btn-ghost app-direct-link" href="https://klinova.breragroup.com.br/?cadastro=1">Testar 7 dias grátis</a>
+      </div>
+      <nav class="foot-c" aria-label="Produto e Módulos">
+        <b>Produto e Hub</b>
+        <a href="/klinova">Visão Geral da Klinova</a>
+        <a href="/klinova/prontuario-eletronico">Prontuário Eletrônico CFP</a>
+        <a href="/klinova/documentos-psicologicos">Documentos CFP 06/2019</a>
+        <a href="/klinova/precos">Planos e Preços</a>
+        <a href="/klinova/migracao">Migração Assistida</a>
+      </nav>
+      <nav class="foot-c" aria-label="Segurança e Conformidade">
+        <b>Segurança e LGPD</b>
+        <a href="/klinova/seguranca-lgpd">Segurança, Zero-IA e LGPD</a>
+        <a href="https://klinova.breragroup.com.br/seguranca">Trust Center (Arquitetura)</a>
+        <a href="https://klinova.breragroup.com.br/dpa">Contrato DPA LGPD v2.0</a>
+        <a href="https://klinova.breragroup.com.br/privacidade">Política de Privacidade</a>
+        <a href="https://klinova.breragroup.com.br/termos">Termos de Uso</a>
+      </nav>
+      <nav class="foot-c" aria-label="Canais Oficiais">
+        <b>Contato e Canais</b>
+        <a href="mailto:klinova@breragroup.com.br">klinova@breragroup.com.br</a>
+        <a href="https://wa.me/554831910781">WhatsApp (48) 3191-0781</a>
+        <a href="https://www.linkedin.com/showcase/klinovabybreragroup/" target="_blank" rel="me noopener noreferrer">LinkedIn Oficial</a>
+        <a href="https://www.instagram.com/klinovapsi/" target="_blank" rel="me noopener noreferrer">Instagram @klinovapsi</a>
+        <a href="https://www.youtube.com/@klinovapsi" target="_blank" rel="me noopener noreferrer">YouTube @klinovapsi</a>
+        <a href="https://www.breragroup.com.br/">Brera Group</a>
+      </nav>
+    </div>
+    <div class="wrap foot-x">
+      <span>© 2026 Brera Desenvolvimento de Softwares Ltda • CNPJ 70.168.465/0001-31 • Curitiba/PR</span>
+      <span>Dados hospedados em São Paulo, Brasil (AWS sa-east-1)</span>
+    </div>
+  </footer>
+  <script src="/klinova/hub.js"></script>
+</body>
+</html>
