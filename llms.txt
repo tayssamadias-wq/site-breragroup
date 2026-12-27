@@ -40,6 +40,7 @@
   - [Calculadora de Valor da Hora Clínica e Simulador PF (Receita Saúde) vs. CNPJ (Fator R)](https://www.breragroup.com.br/klinova/ferramentas/calculadora-hora-clinica-pf-pj)
   - [Checklist Interativo de Adequação do Consultório à LGPD e às Resoluções do CFP](https://www.breragroup.com.br/klinova/ferramentas/checklist-lgpd-cfp)
   - [Gerador Estruturado de Contrato Terapêutico e Termo de Ciência LGPD (Res. CFP 09/2024)](https://www.breragroup.com.br/klinova/ferramentas/gerador-contrato-terapeutico)
+- [Programa de Parceria Técnica para Contabilidades de Saúde e Psicologia](https://www.breragroup.com.br/klinova/parceiros-contabeis): Dossiê técnico de conformidade fiscal (Receita Saúde PF, Livro-Caixa, NFS-e, DMED e repasses %) com isolamento estrito do sigilo clínico CFP/LGPD.
 - [Central de Segurança e Arquitetura Técnica (Trust Center)](https://klinova.breragroup.com.br/seguranca): Whitepaper técnico de criptografia AES-256-GCM, localização dos servidores no Brasil (`sa-east-1`), backups (RPO 24h / RTO 4h), 2FA (`AAL2`), Envelope Encryption DEK v2, RBAC, trilha imutável e Protocolo Break-Glass.
 - [Contrato Formal de Operador de Dados — DPA LGPD](https://klinova.breragroup.com.br/dpa): Instrumento contratual público que rege o tratamento de dados sob a Lei nº 13.709/2018 (LGPD), SLA de notificação de 48h e garantias de portabilidade.
 - [Política de Privacidade e LGPD da Klinova](https://klinova.breragroup.com.br/privacidade): Diretrizes de privacidade, bases legais e direitos dos titulares.
