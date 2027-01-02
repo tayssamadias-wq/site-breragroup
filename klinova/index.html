@@ -910,7 +910,7 @@ h1{letter-spacing:-.03em}
   <div class="nav-in">
     <a class="logo" href="#topo" aria-label="Klinova, início"><img src="/klinova/img/logo-h-branco.png" alt="Klinova" width="128" height="30"></a>
     <nav class="nav-l" aria-label="Seções"><a href="#recursos">Recursos</a><a href="#sigilo">Sigilo</a><a href="#planos">Planos</a><a href="/klinova/ferramentas">Ferramentas</a><a href="/klinova/comparativo">Comparativo</a><a href="/klinova/blog">Blog</a></nav>
-    <a class="btn-ghost" href="https://klinova.breragroup.com.br"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 21V5a2 2 0 0 1 2-2h8v18"/><path d="M15 4l4 1.5V21"/><path d="M11.5 12.5h.5"/></svg>Entrar</a>
+    <a class="btn-ghost app-direct-link" href="https://klinova.breragroup.com.br" onclick="trackKlinovaEvent('ClickEntrarNav')"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 21V5a2 2 0 0 1 2-2h8v18"/><path d="M15 4l4 1.5V21"/><path d="M11.5 12.5h.5"/></svg>Entrar</a>
   </div>
 </header><main>
 <section class="hero" id="topo">
@@ -1278,7 +1278,7 @@ h1{letter-spacing:-.03em}
     <div class="foot-b">
       <img class="foot-logo" src="/klinova/img/logo-h-branco.png" alt="Klinova" width="128" height="30">
       <p class="foot-s">Gestão para psicólogos e clínicas</p>
-      <a class="btn-ghost" href="https://klinova.breragroup.com.br"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 21V5a2 2 0 0 1 2-2h8v18"/><path d="M15 4l4 1.5V21"/><path d="M11.5 12.5h.5"/></svg>Entrar</a>
+      <a class="btn-ghost app-direct-link" href="https://klinova.breragroup.com.br" onclick="trackKlinovaEvent('ClickEntrarNav')"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 21V5a2 2 0 0 1 2-2h8v18"/><path d="M15 4l4 1.5V21"/><path d="M11.5 12.5h.5"/></svg>Entrar</a>
     </div>
     <nav class="foot-c" aria-label="Produto"><b>Produto e Hub</b><a href="#recursos">Recursos</a><a href="/klinova/prontuario-eletronico">Prontuário CFP 01/2009</a><a href="/klinova/documentos-psicologicos">Documentos CFP 06/2019</a><a href="/klinova/precos">Planos e Preços</a><a href="/klinova/ferramentas">Ferramentas Gratuitas</a><a href="/klinova/comparativo">Comparativo de Sistemas</a><a href="/klinova/comparativo/alternativas-psicomanager">Alternativas ao PsicoManager</a><a href="/klinova/blog">Blog Técnico e Regulatório</a><a href="/klinova/migracao">Migração Assistida</a></nav>
     <nav class="foot-c" aria-label="Segurança e LGPD"><b>Segurança e LGPD</b><a href="/klinova/seguranca-lgpd">Segurança, Zero-IA e LGPD</a><a href="https://klinova.breragroup.com.br/seguranca">Trust Center (Arquitetura)</a><a href="https://klinova.breragroup.com.br/dpa">Contrato DPA</a><a href="https://klinova.breragroup.com.br/privacidade">Privacidade</a><a href="https://klinova.breragroup.com.br/termos">Termos</a></nav>
@@ -1499,6 +1499,7 @@ h1{letter-spacing:-.03em}
     const k = b.dataset.doc;
     $$('.chip').forEach(c => c.setAttribute('aria-pressed', String(c === b)));
     renderHeroDoc(k, 0);
+    if (typeof trackKlinovaEvent === 'function') trackKlinovaEvent('InteractDoc_' + k);
   }));
 
   $$('[data-m2-modes] .m2-mode').forEach(btn => btn.addEventListener('click', () => {
@@ -1650,7 +1651,7 @@ function trackKlinovaEvent(eventName, payload) {
       }
     }
     if (typeof window.gtag === 'function') {
-      window.gtag('event', eventName, payload || {});
+      window.gtag('event', eventName, Object.assign({ transport_type: 'beacon' }, payload || {}));
     }
   } catch (e) {}
 }

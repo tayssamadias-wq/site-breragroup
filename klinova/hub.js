@@ -30,7 +30,7 @@
         }
       }
       if (typeof window.gtag === 'function') {
-        window.gtag('event', eventName, payload || {});
+        window.gtag('event', eventName, Object.assign({ transport_type: 'beacon' }, payload || {}));
       }
     } catch (e) {}
   };
@@ -44,7 +44,7 @@
   });
 
   if (window.location.search) {
-    document.querySelectorAll('a.app-direct-link').forEach(function (link) {
+    document.querySelectorAll('a.app-direct-link, a[href^="https://klinova.breragroup.com.br"]').forEach(function (link) {
       var base = link.getAttribute('href') || 'https://klinova.breragroup.com.br';
       link.setAttribute('href', buildKlinovaAppUrl(base));
     });
